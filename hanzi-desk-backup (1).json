@@ -1,0 +1,5452 @@
+{
+  "words": [
+    {
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "meaning": "bây giờ",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "5217ed43-646e-4b98-9087-20f401a25f5b"
+    },
+    {
+      "hanzi": "跟",
+      "pinyin": "gēn",
+      "meaning": "cùng, với",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "284dc60b-2e05-4ff9-add5-8f2f9d3ea8e5"
+    },
+    {
+      "hanzi": "一起",
+      "pinyin": "yìqǐ",
+      "meaning": "cùng nhau",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "9b7205f8-ca1d-481a-8a5f-176f23b23ac1"
+    },
+    {
+      "hanzi": "咱们",
+      "pinyin": "zánmen",
+      "meaning": "chúng tôi",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "7029f61f-ecd1-4758-a10e-2b28f49a3893"
+    },
+    {
+      "hanzi": "走",
+      "pinyin": "zǒu",
+      "meaning": "đi",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "5e0ed8bd-8d01-4740-b728-8bd0217492eb"
+    },
+    {
+      "hanzi": "常(常)",
+      "pinyin": "cháng(cháng)",
+      "meaning": "thường, thông thường",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "04c9213b-4f65-4db6-a182-abb7cb69d49d"
+    },
+    {
+      "hanzi": "有时候",
+      "pinyin": "yǒu shíhou",
+      "meaning": "có lúc, có khi, có thời gian",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "ad1105cb-9288-4103-b288-37dfc16d6532"
+    },
+    {
+      "hanzi": "时候",
+      "pinyin": "shíhou",
+      "meaning": "thời gian, khi, lúc",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "79814080-773a-4c3f-8264-e87526bd928b"
+    },
+    {
+      "hanzi": "借",
+      "pinyin": "jiè",
+      "meaning": "vay, mượn",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "beea7d40-3569-46c8-8903-b6e0dfef4a53"
+    },
+    {
+      "hanzi": "上网",
+      "pinyin": "shàng wǎng",
+      "meaning": "lên mạng",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "5524add6-9899-47f5-87fe-ed5f7ab156f8"
+    },
+    {
+      "hanzi": "网",
+      "pinyin": "wǎng",
+      "meaning": "mạng, nét",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "20908d5b-88fb-45b6-a5c9-becda40b7d2a"
+    },
+    {
+      "hanzi": "查",
+      "pinyin": "chá",
+      "meaning": "kiểm tra, tìm kiếm",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "e4ee8949-cb3c-45b8-a048-5430d5d181ad"
+    },
+    {
+      "hanzi": "资料",
+      "pinyin": "zīliào",
+      "meaning": "tư liệu, tài liệu",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "99b2cf3e-5ce4-4f55-b5a1-4504398ca96d"
+    },
+    {
+      "hanzi": "总(是)",
+      "pinyin": "zǒng(shì)",
+      "meaning": "tổng, luôn luôn",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "75af3cd5-8d07-4b92-9a97-c575f1755fe9"
+    },
+    {
+      "hanzi": "安静",
+      "pinyin": "ānjìng",
+      "meaning": "yên tĩnh, yên lặng",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "50eabdc5-c94b-446b-a586-59724a6ff2ee"
+    },
+    {
+      "hanzi": "晚上",
+      "pinyin": "wǎnshang",
+      "meaning": "buổi tối",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "8465f43c-e86a-4ecb-b046-ec76853e1ebf"
+    },
+    {
+      "hanzi": "复习",
+      "pinyin": "fùxí",
+      "meaning": "ôn tập",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "250dc04e-b52b-4914-bbf4-e435a2de3bff"
+    },
+    {
+      "hanzi": "课文",
+      "pinyin": "kèwén",
+      "meaning": "bài khóa, bài đọc",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "456c1511-e0a4-472b-bf9b-fbf1c487a20a"
+    },
+    {
+      "hanzi": "预习",
+      "pinyin": "yùxí",
+      "meaning": "chuẩn bị bài",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "983c5c54-5c43-4c9b-b092-d5ee9cdca765"
+    },
+    {
+      "hanzi": "生词",
+      "pinyin": "shēngcí",
+      "meaning": "từ mới",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "5a712297-ae41-4e52-b07f-1dfdbfad9e88"
+    },
+    {
+      "hanzi": "或者",
+      "pinyin": "huòzhě",
+      "meaning": "hoặc, hoặc là",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "53ce5536-d55d-4bcf-afa3-854b28080a89"
+    },
+    {
+      "hanzi": "练习",
+      "pinyin": "liànxí",
+      "meaning": "luyện tập",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "796ae48d-ee15-4c2c-914b-ab193d7aa3da"
+    },
+    {
+      "hanzi": "聊天儿",
+      "pinyin": "liáo tiānr",
+      "meaning": "nói chuyện, tán chuyện",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "5936d335-b146-439d-8aa3-c1e8c1410b78"
+    },
+    {
+      "hanzi": "收发",
+      "pinyin": "shōufā",
+      "meaning": "nhận và chuyển đi",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "4fcac399-748c-4861-a9d1-ffdf7648dea2"
+    },
+    {
+      "hanzi": "收",
+      "pinyin": "shōu",
+      "meaning": "thu, nhận",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "ec7cc548-12d9-4cb2-aecd-96b2de907fc6"
+    },
+    {
+      "hanzi": "发",
+      "pinyin": "fā",
+      "meaning": "gửi đi, chuyển đi",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "b04038e8-093d-4c9e-96a5-0cd5e93fc7c8"
+    },
+    {
+      "hanzi": "伊妹儿",
+      "pinyin": "yīmèir",
+      "meaning": "mail, thư điện tử",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "85b29eba-3ab6-4f38-b8b2-5a44cf1976bb"
+    },
+    {
+      "hanzi": "电影",
+      "pinyin": "diànyǐng",
+      "meaning": "điện ảnh",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "b324fab8-1fd8-429f-ae90-ded3d855a559"
+    },
+    {
+      "hanzi": "电视剧",
+      "pinyin": "diànshìjù",
+      "meaning": "phim truyền hình",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "07e23979-3308-4d88-8a24-9c21205625ba"
+    },
+    {
+      "hanzi": "电视",
+      "pinyin": "diànshì",
+      "meaning": "ti vi, vô tuyến",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "95a13b48-33f0-41a8-b542-d46e2d5c6f8a"
+    },
+    {
+      "hanzi": "休息",
+      "pinyin": "xiūxi",
+      "meaning": "nghỉ ngơi",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "955d8930-ae42-4392-98c7-cacde705d13f"
+    },
+    {
+      "hanzi": "宿舍",
+      "pinyin": "sùshè",
+      "meaning": "kí túc xá",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "353a999b-be30-4402-b444-ead841decf39"
+    },
+    {
+      "hanzi": "公园",
+      "pinyin": "gōngyuán",
+      "meaning": "công viên",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "18bf5e7a-992b-48ec-a8a0-aec2de90a457"
+    },
+    {
+      "hanzi": "超市",
+      "pinyin": "chāoshì",
+      "meaning": "siêu thị",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "cacab9e0-c871-4004-b063-890af1d1be21"
+    },
+    {
+      "hanzi": "东西",
+      "pinyin": "dōngxi",
+      "meaning": "đồ vật",
+      "example": "",
+      "known": false,
+      "created": 1798015104039,
+      "lesson": "bài 16",
+      "id": "d967a37a-bc1a-4321-88d5-819de4e119d3"
+    },
+    {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "meaning": "đang",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "bca2db30-295e-4fef-ab31-703736491ff4"
+    },
+    {
+      "hanzi": "出来",
+      "pinyin": "chūlai",
+      "meaning": "ra đây, ra",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "97817dd5-5945-4204-8f17-1044d7433bbb"
+    },
+    {
+      "hanzi": "来",
+      "pinyin": "lái",
+      "meaning": "đến, tới",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "a800d837-1a5d-47cf-a6d8-bd11f34a7328"
+    },
+    {
+      "hanzi": "正在",
+      "pinyin": "zhèngzài",
+      "meaning": "đang",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "da543c9e-4512-4c54-ab5a-fd4c394334e3"
+    },
+    {
+      "hanzi": "音乐",
+      "pinyin": "yīnyuè",
+      "meaning": "âm nhạc",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "60a33d00-d7e3-4612-9935-0e3a151be3da"
+    },
+    {
+      "hanzi": "没有",
+      "pinyin": "méiyǒu",
+      "meaning": "không có",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "99231209-f93d-479d-a6d6-91128985d247"
+    },
+    {
+      "hanzi": "正",
+      "pinyin": "zhèng",
+      "meaning": "đang",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "a7d29aeb-be06-4a9b-8315-9055c19ddf90"
+    },
+    {
+      "hanzi": "录音",
+      "pinyin": "lùyīn",
+      "meaning": "ghi âm",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "02406445-b25e-4b00-9395-721cc4250517"
+    },
+    {
+      "hanzi": "事",
+      "pinyin": "shì",
+      "meaning": "sự việc, việc",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "4b461ca8-f551-4884-a92b-181418e69b3d"
+    },
+    {
+      "hanzi": "书店",
+      "pinyin": "shūdiàn",
+      "meaning": "hiệu sách",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "2bb07e14-c560-465b-9839-0052c3e752ad"
+    },
+    {
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "meaning": "muốn",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "cee71602-87ca-4cf2-a33f-b7da183834d6"
+    },
+    {
+      "hanzi": "汉英",
+      "pinyin": "Hàn-Yīng",
+      "meaning": "Hán -Anh",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "3df225ef-56c5-4f47-8d5a-e011bbff3cf5"
+    },
+    {
+      "hanzi": "坐",
+      "pinyin": "zuò",
+      "meaning": "ngồi",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "7c1b0f67-cce2-412a-9f92-50b9d2adcae4"
+    },
+    {
+      "hanzi": "挤",
+      "pinyin": "jǐ",
+      "meaning": "bóp, nặn, chen chúc, dồn đống",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "ae84f5de-6e5f-42d6-b483-146988afcdb7"
+    },
+    {
+      "hanzi": "骑",
+      "pinyin": "qí",
+      "meaning": "cưỡi, đi",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "0cd77143-9010-467a-b755-8d92b453cb1f"
+    },
+    {
+      "hanzi": "行",
+      "pinyin": "xíng",
+      "meaning": "được, không sao",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "6a1a7a4c-45f2-4e6b-b051-11fc70ddb119"
+    },
+    {
+      "hanzi": "门",
+      "pinyin": "mén",
+      "meaning": "môn (học)",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "c0ea80a8-c13b-475e-906e-7f63e5d95b2e"
+    },
+    {
+      "hanzi": "课",
+      "pinyin": "kè",
+      "meaning": "bài, môn học",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "6fee2331-ae1a-4ee2-8f34-01002501e05b"
+    },
+    {
+      "hanzi": "综合",
+      "pinyin": "zōnghé",
+      "meaning": "tổng hợp",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "64501a23-4382-498e-90ec-c8a3263f212d"
+    },
+    {
+      "hanzi": "口语",
+      "pinyin": "kǒuyǔ",
+      "meaning": "khẩu ngữ",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "206951f6-afec-4bc8-80c9-30ef0b6ecfb3"
+    },
+    {
+      "hanzi": "听力",
+      "pinyin": "tīnglì",
+      "meaning": "nghe hiểu",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "14807d7f-b56d-41eb-b170-751f98f48c33"
+    },
+    {
+      "hanzi": "阅读",
+      "pinyin": "yuèdú",
+      "meaning": "đọc",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "7bb101f3-52fc-4fd6-b961-ab298a444fe0"
+    },
+    {
+      "hanzi": "文化",
+      "pinyin": "wénhuà",
+      "meaning": "văn hóa",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "50733fef-dbe3-4f87-8fe0-8f36493a113e"
+    },
+    {
+      "hanzi": "体育",
+      "pinyin": "tǐyù",
+      "meaning": "thể dục",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "28e4ffc3-e1df-464a-bb49-796ccf18e861"
+    },
+    {
+      "hanzi": "教",
+      "pinyin": "jiāo",
+      "meaning": "dạy",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "25a1b5c8-e447-43c2-ad3c-085d2786c5d5"
+    },
+    {
+      "hanzi": "打电话",
+      "pinyin": "dǎ diànhuà",
+      "meaning": "gọi điện thoại",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "bc911e18-20c6-4cff-9114-3b0d34bae6b8"
+    },
+    {
+      "hanzi": "飞机",
+      "pinyin": "fēijī",
+      "meaning": "máy bay",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "3968738c-4643-497c-b7c9-344f9ff66e41"
+    },
+    {
+      "hanzi": "火车",
+      "pinyin": "huǒchē",
+      "meaning": "tàu hỏa",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "b942a2f0-a871-468c-a125-60187c0ebff1"
+    },
+    {
+      "hanzi": "走路",
+      "pinyin": "zǒu lù",
+      "meaning": "đi bộ",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "48bb1ede-ce16-42eb-b147-f8ccb91a333f"
+    },
+    {
+      "hanzi": "打的",
+      "pinyin": "dǎ dí",
+      "meaning": "đi taxi",
+      "example": "",
+      "known": false,
+      "created": 1798015104040,
+      "lesson": "bài 17",
+      "id": "534e7e26-46e1-4d32-afc7-806bf6b9ebc7"
+    },
+    {
+      "hanzi": "包裹",
+      "pinyin": "bāoguǒ",
+      "meaning": "bưu phẩm, bưu kiện",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "be9e2b72-5a7c-4bfb-89e0-19f812e69ecc"
+    },
+    {
+      "hanzi": "顺便",
+      "pinyin": "shùnbiàn",
+      "meaning": "nhân tiện, tiện thể",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "a41a47b4-7956-466b-9bf3-521490d77926"
+    },
+    {
+      "hanzi": "替",
+      "pinyin": "tì",
+      "meaning": "thế, thay thế",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "ddbe9f0a-a3cd-43f1-8d88-054df8c20b16"
+    },
+    {
+      "hanzi": "邮票",
+      "pinyin": "yóupiào",
+      "meaning": "tem thư",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "8f5c99d2-3fbf-444e-81e9-42d0816980ac"
+    },
+    {
+      "hanzi": "份",
+      "pinyin": "fèn",
+      "meaning": "phần, số, bản",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "c12b5826-e15d-4ad5-9138-fb6fca220380"
+    },
+    {
+      "hanzi": "青年",
+      "pinyin": "qīngnián",
+      "meaning": "thanh niên",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "78a8b2a1-04b7-44e4-ba3b-debee50b13d4"
+    },
+    {
+      "hanzi": "报",
+      "pinyin": "bào",
+      "meaning": "báo",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "eb3031b1-7b3b-4d8f-9cd8-f000ba4f23bc"
+    },
+    {
+      "hanzi": "报纸",
+      "pinyin": "bàozhǐ",
+      "meaning": "báo chí, giấy in báo",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "293309d0-974b-453f-8e30-dd482c05ba97"
+    },
+    {
+      "hanzi": "拿",
+      "pinyin": "ná",
+      "meaning": "cầm, lấy, nhặt",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "0f1491c1-47fe-4815-807a-19fd046ef9fa"
+    },
+    {
+      "hanzi": "不用",
+      "pinyin": "búyòng",
+      "meaning": "không cần, không dùng",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "264723da-3808-4a97-a1a7-24f6bf664b86"
+    },
+    {
+      "hanzi": "用",
+      "pinyin": "yòng",
+      "meaning": "dùng",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "fc301a42-e136-49ce-a94d-d9f1ed5f0489"
+    },
+    {
+      "hanzi": "旅行",
+      "pinyin": "lǚxíng",
+      "meaning": "du lịch",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "9a484b62-3953-4a36-b35e-72322709e4a5"
+    },
+    {
+      "hanzi": "代表",
+      "pinyin": "dàibiǎo",
+      "meaning": "đại biểu, đại diện",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "d5e9129b-45d2-479e-a847-12dad171bf1c"
+    },
+    {
+      "hanzi": "团",
+      "pinyin": "tuán",
+      "meaning": "đoàn",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "2b6f5264-05a4-4345-8801-af5827ecd5aa"
+    },
+    {
+      "hanzi": "参观",
+      "pinyin": "cānguān",
+      "meaning": "tham quan",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "98ea71cc-4a3e-489b-bae9-cc294ac5c0a4"
+    },
+    {
+      "hanzi": "当",
+      "pinyin": "dāng",
+      "meaning": "làm",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "3e0ff4a5-f5e2-4c8a-b00b-16ec92bd12b7"
+    },
+    {
+      "hanzi": "翻译",
+      "pinyin": "fānyì",
+      "meaning": "phiên dịch",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "db955428-73e7-4606-95c0-0919df649e7f"
+    },
+    {
+      "hanzi": "飞",
+      "pinyin": "fēi",
+      "meaning": "bay",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "a2641947-4b77-43ae-b9b8-9ef83121fd61"
+    },
+    {
+      "hanzi": "回来",
+      "pinyin": "huílai",
+      "meaning": "về, trở về",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "b6eeeaf2-f3d6-4fde-b6e1-660b13a61b5a"
+    },
+    {
+      "hanzi": "办",
+      "pinyin": "bàn",
+      "meaning": "làm",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "875ea0e2-0037-4f8f-9abc-a323d77a5ec6"
+    },
+    {
+      "hanzi": "帮",
+      "pinyin": "bāng",
+      "meaning": "giúp, giúp đỡ",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "04bc94d2-8f5a-4897-9937-d5535eb94590"
+    },
+    {
+      "hanzi": "浇",
+      "pinyin": "jiāo",
+      "meaning": "tưới, dội, đổ",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "ea165a4a-4f97-423a-94d3-d59ce09ab789"
+    },
+    {
+      "hanzi": "花",
+      "pinyin": "huā",
+      "meaning": "hoa",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "80468e2c-9e39-4903-a563-67197bfbf131"
+    },
+    {
+      "hanzi": "没问题",
+      "pinyin": "méi wèntí",
+      "meaning": "không việc gì, không sao",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "30aadb7b-e6b9-475d-a9d2-2582c0062851"
+    },
+    {
+      "hanzi": "问题",
+      "pinyin": "wèntí",
+      "meaning": "vấn đề, câu hỏi",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "e8c64c3c-d143-457f-bdc8-9266d222480f"
+    },
+    {
+      "hanzi": "上海",
+      "pinyin": "Shànghǎi",
+      "meaning": "Thượng Hải",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "6cba7b84-6f01-40c5-a4ca-b984964fcc34"
+    },
+    {
+      "hanzi": "珍妮",
+      "pinyin": "Zhēnní",
+      "meaning": "Janet",
+      "example": "",
+      "known": false,
+      "created": 1798015104041,
+      "lesson": "bài 18",
+      "id": "6bd72af5-45b6-42cd-9485-6529d149e4ad"
+    },
+    {
+      "hanzi": "羽绒服",
+      "pinyin": "yǔróngfú",
+      "meaning": "áo lông vũ",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "34c46b94-3a37-4a54-aeef-8a19e1a5256a"
+    },
+    {
+      "hanzi": "又…又…",
+      "pinyin": "yòu…yòu…",
+      "meaning": "vừa... vừa...",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "69af1b37-6459-482d-85eb-b3ddd344a244"
+    },
+    {
+      "hanzi": "便宜",
+      "pinyin": "piányi",
+      "meaning": "rẻ",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "7fa86786-016e-4c83-8a55-a8628da57529"
+    },
+    {
+      "hanzi": "长",
+      "pinyin": "cháng",
+      "meaning": "dài",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "0b1b0f7d-81cb-4df9-a37e-72fbb4caac4a"
+    },
+    {
+      "hanzi": "一点儿",
+      "pinyin": "yìdiǎnr",
+      "meaning": "một chút",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "f5d0848f-d737-448c-9bbf-955ee200e9d8"
+    },
+    {
+      "hanzi": "短",
+      "pinyin": "duǎn",
+      "meaning": "ngắn",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "38fd9909-41a0-4657-a836-85d58800f3e5"
+    },
+    {
+      "hanzi": "深",
+      "pinyin": "shēn",
+      "meaning": "thẫm, sâu",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "0a6e1601-215d-46f4-a09f-ead83bb68caf"
+    },
+    {
+      "hanzi": "浅",
+      "pinyin": "qiǎn",
+      "meaning": "nhạt, cạn",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "17182ebb-8213-4eac-8f04-37d399df03d0"
+    },
+    {
+      "hanzi": "试",
+      "pinyin": "shì",
+      "meaning": "thử, thi",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "dd6327ac-2621-490d-b7ce-94c194d147d3"
+    },
+    {
+      "hanzi": "可以",
+      "pinyin": "kěyǐ",
+      "meaning": "có thể",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "d3fd73af-dd5f-4016-ab70-7cfec5bfb00a"
+    },
+    {
+      "hanzi": "当然",
+      "pinyin": "dāngrán",
+      "meaning": "tất nhiên, dĩ nhiên",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "a1b0eba6-30d9-448a-8bd3-399c420ee1dc"
+    },
+    {
+      "hanzi": "肥",
+      "pinyin": "féi",
+      "meaning": "to, béo, rộng",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "85e866ed-f8a7-4287-b449-522cd607a48b"
+    },
+    {
+      "hanzi": "胖",
+      "pinyin": "pàng",
+      "meaning": "béo, mập",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "786496e2-0fe4-4cd1-bc12-4e9b536adb99"
+    },
+    {
+      "hanzi": "瘦",
+      "pinyin": "shòu",
+      "meaning": "nhỏ, gầy, chật, hẹp",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "26a5513c-3623-4e32-904a-997770d11e61"
+    },
+    {
+      "hanzi": "合适",
+      "pinyin": "héshì",
+      "meaning": "thích hợp, vừa vặn",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "060a0d33-1cc3-488c-bf78-9e2b507fe647"
+    },
+    {
+      "hanzi": "好看",
+      "pinyin": "hǎokàn",
+      "meaning": "đẹp, xinh, ưa nhìn",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "d1743aa1-b6a2-4ea7-828b-c4ce82b371ac"
+    },
+    {
+      "hanzi": "种",
+      "pinyin": "zhǒng",
+      "meaning": "chủng loại, loại",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "d3c8f98d-915b-4a6a-813c-8fd2e062b94d"
+    },
+    {
+      "hanzi": "打折",
+      "pinyin": "dǎ zhé",
+      "meaning": "giảm giá, chiết khấu",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "2308229d-5940-4f5c-af16-7f793f4307f6"
+    },
+    {
+      "hanzi": "面包",
+      "pinyin": "miànbāo",
+      "meaning": "bánh bao",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "fa5893c8-1af5-42c2-a0b1-a80b1bd2e3cf"
+    },
+    {
+      "hanzi": "鞋",
+      "pinyin": "xié",
+      "meaning": "giày",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "7bfcf976-9663-420d-9c2f-65363b18d65f"
+    },
+    {
+      "hanzi": "双",
+      "pinyin": "shuāng",
+      "meaning": "đôi",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "adf8e82c-3f4c-455f-9c20-502b008be870"
+    },
+    {
+      "hanzi": "毛衣",
+      "pinyin": "máoyī",
+      "meaning": "áo len",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "b69c125f-3616-49ac-954d-055ec0d8136a"
+    },
+    {
+      "hanzi": "听说",
+      "pinyin": "tīngshuō",
+      "meaning": "nghe nói",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "dd9e625a-fdc7-4984-89ca-c5d162357759"
+    },
+    {
+      "hanzi": "冬天",
+      "pinyin": "dōngtiān",
+      "meaning": "mùa đông",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "1e3d49ff-cc74-4f61-a81f-2ff08ea2b6f4"
+    },
+    {
+      "hanzi": "冷",
+      "pinyin": "lěng",
+      "meaning": "lạnh",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "9b4fbea4-baa7-4c07-a717-51b3ed493b2c"
+    },
+    {
+      "hanzi": "机场",
+      "pinyin": "jīchǎng",
+      "meaning": "sân bay",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "8b56a0b1-55ea-4796-b986-98d6186ead94"
+    },
+    {
+      "hanzi": "接",
+      "pinyin": "jiē",
+      "meaning": "đón, tiếp",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "e5c489a9-d31f-462e-bae9-2ec622410396"
+    },
+    {
+      "hanzi": "能",
+      "pinyin": "néng",
+      "meaning": "có thể",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "592e64a6-c2fd-4e33-a70e-b9cb23e5dc92"
+    },
+    {
+      "hanzi": "展览",
+      "pinyin": "zhǎnlǎn",
+      "meaning": "triển lãm",
+      "example": "",
+      "known": false,
+      "created": 1798015104043,
+      "lesson": "bài 19",
+      "id": "2c5af81f-9bad-46ee-a2fd-27c0890bff68"
+    },
+    {
+      "hanzi": "年",
+      "pinyin": "nián",
+      "meaning": "năm",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "51129884-24ae-4343-891b-ed03974a078a"
+    },
+    {
+      "hanzi": "今年",
+      "pinyin": "jīnnián",
+      "meaning": "năm nay",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "3f5bc1a3-e970-407a-9a29-7b35e16ad11a"
+    },
+    {
+      "hanzi": "明年",
+      "pinyin": "míngnián",
+      "meaning": "sang năm",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "b6657fac-492e-483b-8b1a-bec05462adea"
+    },
+    {
+      "hanzi": "后年",
+      "pinyin": "hòunián",
+      "meaning": "năm sau nữa, năm kia",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "44f3fdbc-85f6-47bf-a00b-b2cc1d817c30"
+    },
+    {
+      "hanzi": "去年",
+      "pinyin": "qùnián",
+      "meaning": "năm ngoái",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "a0f7e36f-8a0e-4b9f-ad1c-34823d404e44"
+    },
+    {
+      "hanzi": "毕业",
+      "pinyin": "bì yè",
+      "meaning": "tốt nghiệp",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "d7ffb16b-8917-4953-a165-82a7ceb341ae"
+    },
+    {
+      "hanzi": "多",
+      "pinyin": "duō",
+      "meaning": "nhiều",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "37e27dfe-01b9-4897-a802-1fa7310cb646"
+    },
+    {
+      "hanzi": "多大",
+      "pinyin": "duō dà",
+      "meaning": "bao nhiêu",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "3b30d831-3b72-48f7-974e-b41bf7b9b40d"
+    },
+    {
+      "hanzi": "岁",
+      "pinyin": "suì",
+      "meaning": "tuổi",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "9d77f150-70db-411c-aac3-a6e67772a3da"
+    },
+    {
+      "hanzi": "属",
+      "pinyin": "shǔ",
+      "meaning": "thuộc, cầm tinh",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "19555d41-180f-469b-8d60-0d69c2e39d35"
+    },
+    {
+      "hanzi": "狗",
+      "pinyin": "gǒu",
+      "meaning": "chó",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "76f5e76d-2152-4bad-958c-832d02dacc8b"
+    },
+    {
+      "hanzi": "月",
+      "pinyin": "yuè",
+      "meaning": "tháng",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "5ca3ae44-df9d-49dd-8fe0-7146cafcec5a"
+    },
+    {
+      "hanzi": "号",
+      "pinyin": "hào",
+      "meaning": "số, ngày",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "5ddc2428-6471-479a-b9c7-b86cbd5920f0"
+    },
+    {
+      "hanzi": "生日",
+      "pinyin": "shēngri",
+      "meaning": "sinh nhật",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "2c1ed021-4836-4ae5-a15b-bc286a87a01c"
+    },
+    {
+      "hanzi": "正好",
+      "pinyin": "zhènghǎo",
+      "meaning": "đúng lúc",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "1e1be671-36d9-4ce3-b419-2983e53b9204"
+    },
+    {
+      "hanzi": "打算",
+      "pinyin": "dǎsuan",
+      "meaning": "dự định, tính toán",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "a4f21134-ec8b-43bc-9cc2-1c3218f7eb1f"
+    },
+    {
+      "hanzi": "过",
+      "pinyin": "guò",
+      "meaning": "quá, đón",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "e171aaca-e9dc-4bcc-8af2-816677858140"
+    },
+    {
+      "hanzi": "准备",
+      "pinyin": "zhǔnbèi",
+      "meaning": "chuẩn bị",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "c669145b-7200-4143-b1a1-2ee3bf625942"
+    },
+    {
+      "hanzi": "举行",
+      "pinyin": "jǔxíng",
+      "meaning": "cử hành, tổ chức",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "ff42a697-0a42-4a4c-a11e-d49129c7bcf4"
+    },
+    {
+      "hanzi": "晚会",
+      "pinyin": "wǎnhuì",
+      "meaning": "dạ hội",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "73d99243-dfa3-4c3b-9c2f-90deb86d69f8"
+    },
+    {
+      "hanzi": "参加",
+      "pinyin": "cānjiā",
+      "meaning": "tham gia",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "05c23b5d-c5fa-488c-b499-3878723f3541"
+    },
+    {
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "meaning": "thời gian",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "8e770355-c27d-4915-beb8-2130fc551345"
+    },
+    {
+      "hanzi": "点(钟)",
+      "pinyin": "diǎn (zhōng)",
+      "meaning": "giờ",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "9b9b5dc4-6c30-4f8a-ad77-2a9657022785"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "meaning": "ngay, liền",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "c3017cc5-449d-4ca2-926b-66f2d34fbd16"
+    },
+    {
+      "hanzi": "一定",
+      "pinyin": "yídìng",
+      "meaning": "nhất định, chắc chắn",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "080a6a3c-edf5-47bd-a98f-492a8b73b0d8"
+    },
+    {
+      "hanzi": "祝",
+      "pinyin": "zhù",
+      "meaning": "chúc",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "dea4e30d-781a-4938-9cfa-1ba3ea56dd78"
+    },
+    {
+      "hanzi": "快乐",
+      "pinyin": "kuàilè",
+      "meaning": "vui vẻ",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "07240920-32e4-484e-9e88-50ba56a841b6"
+    },
+    {
+      "hanzi": "祝你生日快乐",
+      "pinyin": "zhù nǐ shēngri kuàilè",
+      "meaning": "Chúc bạn sinh nhật vui vẻ.",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "9b0ba13c-33d3-4607-ab57-f4e4eae2ba53"
+    },
+    {
+      "hanzi": "新年",
+      "pinyin": "xīnnián",
+      "meaning": "năm mới",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "bb0808c0-2195-4a34-9086-ba66716ef552"
+    },
+    {
+      "hanzi": "春节",
+      "pinyin": "Chūn Jié",
+      "meaning": "Tết âm lịch",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "dc971315-375f-4b2b-8f16-558f046ec151"
+    },
+    {
+      "hanzi": "圣诞节",
+      "pinyin": "Shèngdàn Jié",
+      "meaning": "lễ Giáng sinh",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "6017d9a4-b6a8-4b7f-a014-6c95a8516413"
+    },
+    {
+      "hanzi": "健康",
+      "pinyin": "jiànkāng",
+      "meaning": "khỏe mạnh",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "d5d2e302-fedc-4c00-8e5c-6686b133307e"
+    },
+    {
+      "hanzi": "大后年",
+      "pinyin": "dàhòunián",
+      "meaning": "ba năm sau, ba năm nữa",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "fefe8a38-5dc5-42e2-94ca-bf520a9ad3be"
+    },
+    {
+      "hanzi": "礼物",
+      "pinyin": "lǐwù",
+      "meaning": "quà tặng, tặng phẩm",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "a29f24db-8998-4560-bc8c-365d1dc1b441"
+    },
+    {
+      "hanzi": "玩具",
+      "pinyin": "wánjù",
+      "meaning": "đồ chơi",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "299ff2ed-04cd-4d21-a15e-7bd59362ba86"
+    },
+    {
+      "hanzi": "有意思",
+      "pinyin": "yǒu yìsi",
+      "meaning": "có ý nghĩa, hay",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "06a97408-fa60-4772-ba89-4069175893cd"
+    },
+    {
+      "hanzi": "出生",
+      "pinyin": "chūshēng",
+      "meaning": "ra đời, sinh",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "bf588fff-dd81-41c8-ab83-9dcef62f0c30"
+    },
+    {
+      "hanzi": "唱歌",
+      "pinyin": "chàng gē",
+      "meaning": "ca hát, hát (bài hát)",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "4e7e9c52-5584-47e4-9c73-12c4fd374013"
+    },
+    {
+      "hanzi": "蛋糕",
+      "pinyin": "dàngāo",
+      "meaning": "bánh ngọt, bánh ga tô",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "abc0ed85-23d1-4a45-9cb3-a064d0c5b1a1"
+    },
+    {
+      "hanzi": "鼠",
+      "pinyin": "shǔ",
+      "meaning": "chuột",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "cf942b01-99da-4fe8-a66d-a68ee73163f2"
+    },
+    {
+      "hanzi": "牛",
+      "pinyin": "niú",
+      "meaning": "trâu",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "75b737b0-ce12-4257-bba9-74caf9c00398"
+    },
+    {
+      "hanzi": "虎",
+      "pinyin": "hǔ",
+      "meaning": "hổ",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "a4766e49-a081-4bad-a940-ef01e374dd22"
+    },
+    {
+      "hanzi": "兔",
+      "pinyin": "tù",
+      "meaning": "mèo (thỏ)",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "aecd8f91-2fb6-40ba-a186-8093d45a0837"
+    },
+    {
+      "hanzi": "龙",
+      "pinyin": "lóng",
+      "meaning": "rồng",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "e20e197a-7d73-4d20-9d97-ce5c299730d3"
+    },
+    {
+      "hanzi": "蛇",
+      "pinyin": "shé",
+      "meaning": "rắn",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "decadc41-1f6e-4647-8949-b2decf9a7fb5"
+    },
+    {
+      "hanzi": "马",
+      "pinyin": "mǎ",
+      "meaning": "ngựa",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "89ad7759-4964-4115-830d-1bb8de999213"
+    },
+    {
+      "hanzi": "羊",
+      "pinyin": "yáng",
+      "meaning": "dê",
+      "example": "",
+      "known": false,
+      "created": 1798015104044,
+      "lesson": "bài 20",
+      "id": "7103981d-97e3-4a03-a714-de9ebcb7b2fa"
+    },
+    {
+      "hanzi": "猴",
+      "pinyin": "hóu",
+      "meaning": "khỉ",
+      "example": "",
+      "known": false,
+      "created": 1798015104045,
+      "lesson": "bài 20",
+      "id": "2cae4498-ac59-4df6-8fff-e4fa619a85b6"
+    },
+    {
+      "hanzi": "鸡",
+      "pinyin": "jī",
+      "meaning": "gà",
+      "example": "",
+      "known": false,
+      "created": 1798015104045,
+      "lesson": "bài 20",
+      "id": "192c89e2-9273-4b7e-9289-d95393ba618e"
+    },
+    {
+      "hanzi": "猪",
+      "pinyin": "zhū",
+      "meaning": "lợn",
+      "example": "",
+      "known": false,
+      "created": 1798015104045,
+      "lesson": "bài 20",
+      "id": "c70963a0-9f38-4332-b733-81434524b0ec"
+    },
+    {
+      "hanzi": "每",
+      "pinyin": "měi",
+      "meaning": "mỗi",
+      "example": "",
+      "known": false,
+      "created": 1798015104045,
+      "lesson": "bài 21",
+      "id": "4a5553d6-67b5-4157-b2e1-d80617677bd8"
+    },
+    {
+      "hanzi": "早上",
+      "pinyin": "zǎoshang",
+      "meaning": "buổi sáng sớm",
+      "example": "",
+      "known": false,
+      "created": 1798015104045,
+      "lesson": "bài 21",
+      "id": "c1470a66-9e23-4b72-a0cd-0f1a558d521d"
+    },
+    {
+      "hanzi": "半",
+      "pinyin": "bàn",
+      "meaning": "nửa, một nửa",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "e58a28a9-cb63-46da-8dfb-9e979625345c"
+    },
+    {
+      "hanzi": "起床",
+      "pinyin": "qǐ chuáng",
+      "meaning": "ngủ dậy",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "2aa886fe-9701-4a8a-b385-cc3c9dab95b0"
+    },
+    {
+      "hanzi": "床",
+      "pinyin": "chuáng",
+      "meaning": "giường",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "86cf3851-0e27-417f-9224-925c10822203"
+    },
+    {
+      "hanzi": "早饭",
+      "pinyin": "zǎofàn",
+      "meaning": "cơm sáng",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "1b3c495d-61ea-4fc3-8d49-f07de5b741b6"
+    },
+    {
+      "hanzi": "午饭",
+      "pinyin": "wǔfàn",
+      "meaning": "cơm trưa",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "2ed9f08e-df6c-4467-aeac-2488aedb24e6"
+    },
+    {
+      "hanzi": "晚饭",
+      "pinyin": "wǎnfàn",
+      "meaning": "cơm tối",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "7e2bc102-20e4-4a1d-bab8-22f14e02f1d9"
+    },
+    {
+      "hanzi": "以后",
+      "pinyin": "yǐhòu",
+      "meaning": "sau này, sau khi",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "3bd35e04-1f30-40fb-8409-1725e9ea0315"
+    },
+    {
+      "hanzi": "差",
+      "pinyin": "chà",
+      "meaning": "kém, thiếu",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "bebcad9f-7914-4ea7-8baf-79859b061d8a"
+    },
+    {
+      "hanzi": "分(钟)",
+      "pinyin": "fēn (zhōng)",
+      "meaning": "phút",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "610a55be-46f3-4d28-b8a2-b8d2de6b861d"
+    },
+    {
+      "hanzi": "上课",
+      "pinyin": "shàng kè",
+      "meaning": "đi học, lên lớp",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "ce0695c4-7a34-4408-b2f9-90a33d573b9d"
+    },
+    {
+      "hanzi": "节",
+      "pinyin": "jié",
+      "meaning": "tiết học",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "12b420c6-c1fc-4625-a90e-df71d9f98c81"
+    },
+    {
+      "hanzi": "教室",
+      "pinyin": "jiàoshì",
+      "meaning": "phòng học",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "893f8051-7bf4-4e9c-880c-681add8cde97"
+    },
+    {
+      "hanzi": "操场",
+      "pinyin": "cāochǎng",
+      "meaning": "sân tập, bãi tập",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "1c5abcdf-8daf-49bf-992d-3d099947b0a9"
+    },
+    {
+      "hanzi": "锻炼",
+      "pinyin": "duànliàn",
+      "meaning": "rèn luyện, tôi luyện",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "cd505bfc-bf92-4ce0-9f07-265ea48078b4"
+    },
+    {
+      "hanzi": "洗澡",
+      "pinyin": "xǐ zǎo",
+      "meaning": "tắm, tắm rửa",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "0dca31c6-cd16-4f94-aa2c-3dad04f669c8"
+    },
+    {
+      "hanzi": "洗",
+      "pinyin": "xǐ",
+      "meaning": "giặt, rửa",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "82cb7eb7-d29a-4ef9-b91c-53dfbb430323"
+    },
+    {
+      "hanzi": "然后",
+      "pinyin": "ránhòu",
+      "meaning": "sau đó",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "18d7f922-b6f4-4633-9771-1be7ca537c27"
+    },
+    {
+      "hanzi": "睡觉",
+      "pinyin": "shuì jiào",
+      "meaning": "ngủ",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "e1c3c7d1-d991-411c-9e90-1099ba2b59cf"
+    },
+    {
+      "hanzi": "爬",
+      "pinyin": "pá",
+      "meaning": "trèo, bò, leo trèo",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "b3f7f0f6-d773-4911-a932-348b78988c05"
+    },
+    {
+      "hanzi": "们",
+      "pinyin": "men",
+      "meaning": "đặt sau đại từ hoặc danh từ để chỉ số nhiều: các",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "423ee7ac-286d-4479-b99f-51427dd930b8"
+    },
+    {
+      "hanzi": "山",
+      "pinyin": "shān",
+      "meaning": "núi",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "0195cb1c-d7ab-4434-802a-2e87b5ce6e39"
+    },
+    {
+      "hanzi": "年级",
+      "pinyin": "niánjí",
+      "meaning": "lớp, năm thứ",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "754ba44f-a4b0-4ce6-977b-e379f514fcdf"
+    },
+    {
+      "hanzi": "出发",
+      "pinyin": "chūfā",
+      "meaning": "xuất phát",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "a6f9431d-41ff-44e6-8fd3-285cdaeb29ab"
+    },
+    {
+      "hanzi": "前",
+      "pinyin": "qián",
+      "meaning": "trước",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "3577a170-c6c1-4d8c-a418-2e9a53f99b11"
+    },
+    {
+      "hanzi": "集合",
+      "pinyin": "jíhé",
+      "meaning": "tập hợp",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "07d5b621-0ed7-4f6c-990e-8ceaa946462a"
+    },
+    {
+      "hanzi": "刻",
+      "pinyin": "kè",
+      "meaning": "một khắc (= 15 phút)",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "00ebcf1e-05ee-469f-94d3-1540801d4cbc"
+    },
+    {
+      "hanzi": "上车",
+      "pinyin": "shàng chē",
+      "meaning": "lên xe",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "afb2ee13-9177-4b98-9829-c11cf6d0b0f2"
+    },
+    {
+      "hanzi": "下车",
+      "pinyin": "xià chē",
+      "meaning": "xuống xe",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "0928f985-ddb4-4bac-aaa4-b60a8d574b9d"
+    },
+    {
+      "hanzi": "准时",
+      "pinyin": "zhǔnshí",
+      "meaning": "đúng giờ",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "48f058c4-07ec-4cca-b4eb-e41d9d437f28"
+    },
+    {
+      "hanzi": "带",
+      "pinyin": "dài",
+      "meaning": "mang, đưa",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "50c002cc-8c73-40dd-bfac-100529d03574"
+    },
+    {
+      "hanzi": "山本",
+      "pinyin": "Shānběn",
+      "meaning": "Yamahon (tên của người Nhật)",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "7ce66e9f-5646-44f9-8160-f3fa3c45d93e"
+    },
+    {
+      "hanzi": "课间",
+      "pinyin": "kèjiān",
+      "meaning": "giờ nghỉ, giờ giải lao",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "79f62119-491f-4ac5-962b-9c888f2f8f08"
+    },
+    {
+      "hanzi": "上班",
+      "pinyin": "shàng bān",
+      "meaning": "đi làm",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "0db6e2ff-216f-41a2-a55b-e60ab6d0a8ec"
+    },
+    {
+      "hanzi": "下班",
+      "pinyin": "xià bān",
+      "meaning": "tan ca (tan làm)",
+      "example": "",
+      "known": false,
+      "created": 1798015104046,
+      "lesson": "bài 21",
+      "id": "080517c2-9d7b-4d96-8e1c-2e8b63b49555"
+    },
+    {
+      "hanzi": "叫",
+      "pinyin": "jiào",
+      "meaning": "gọi, kêu",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "84415fd1-36c4-4fd2-98fd-bd6558f6b2dc"
+    },
+    {
+      "hanzi": "让",
+      "pinyin": "ràng",
+      "meaning": "nhượng, cho phép",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "7d4a7c24-21a0-4160-a112-637c8d52ba1a"
+    },
+    {
+      "hanzi": "大家",
+      "pinyin": "dàjiā",
+      "meaning": "mọi người",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "99ebd8cd-e907-4cb2-813d-6d2296e5cf99"
+    },
+    {
+      "hanzi": "谈",
+      "pinyin": "tán",
+      "meaning": "nói, đàm thoại",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "92d253f8-99ec-4b18-8097-3bebe0f27929"
+    },
+    {
+      "hanzi": "自己",
+      "pinyin": "zìjǐ",
+      "meaning": "tự mình, bản thân",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "78c23f32-f0c0-4170-aead-914c61c3025b"
+    },
+    {
+      "hanzi": "爱好",
+      "pinyin": "àihào",
+      "meaning": "sở thích",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "5a7bef9a-f420-42b5-a76e-f88274f84dcd"
+    },
+    {
+      "hanzi": "京剧",
+      "pinyin": "jīngjù",
+      "meaning": "kinh kịch",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "48dc21cc-1c84-470c-b18a-a195b0990784"
+    },
+    {
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "meaning": "thích",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "fa7b2254-1aa0-4b1f-8240-325c938b1f2a"
+    },
+    {
+      "hanzi": "非常",
+      "pinyin": "fēicháng",
+      "meaning": "vô cùng, đặc biệt",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "39f703f6-405f-4648-9790-009da11995b1"
+    },
+    {
+      "hanzi": "唱",
+      "pinyin": "chàng",
+      "meaning": "hát",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "991c5b0c-b61b-409b-b943-ab85ad1701ca"
+    },
+    {
+      "hanzi": "玩",
+      "pinyin": "wán",
+      "meaning": "chơi",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "c52952cc-1eed-4162-bf23-4973ebd7e781"
+    },
+    {
+      "hanzi": "电脑",
+      "pinyin": "diànnǎo",
+      "meaning": "máy tính",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "70c0c919-d272-4dc6-99eb-48ae178e222d"
+    },
+    {
+      "hanzi": "下课",
+      "pinyin": "xià kè",
+      "meaning": "tan học",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "20c98098-8702-497d-9c7c-908e1f384fbf"
+    },
+    {
+      "hanzi": "感到",
+      "pinyin": "gǎndào",
+      "meaning": "cảm thấy, thấy",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "8a1022c6-268b-4e5c-a446-3d3468a43573"
+    },
+    {
+      "hanzi": "心情",
+      "pinyin": "xīnqíng",
+      "meaning": "tâm tình, tâm trạng",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "a4ef4546-32c6-4ad6-8d7e-1b3c8ebf1a19"
+    },
+    {
+      "hanzi": "愉快",
+      "pinyin": "yúkuài",
+      "meaning": "vui vẻ, vui mừng, vui sướng",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "aeb06b48-0a59-4ad0-9508-1cbcb70eac5d"
+    },
+    {
+      "hanzi": "业余",
+      "pinyin": "yèyú",
+      "meaning": "nghiệp dư, không chuyên",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "e902168c-c8a0-4453-b853-d268bae86a73"
+    },
+    {
+      "hanzi": "以前",
+      "pinyin": "yǐqián",
+      "meaning": "trước đây, trước khi",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "d34143ea-7a7b-42bc-8ced-904b443b2fc5"
+    },
+    {
+      "hanzi": "就",
+      "pinyin": "jiù",
+      "meaning": "thì, ngay, liền",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "9f9513f9-4640-4ebb-80db-9ffaac2ace3b"
+    },
+    {
+      "hanzi": "对",
+      "pinyin": "duì",
+      "meaning": "đối, đúng",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "5b374313-fcdf-4d44-8757-e429d46cd2b1"
+    },
+    {
+      "hanzi": "书法",
+      "pinyin": "shūfǎ",
+      "meaning": "thư pháp",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "fa5daa99-b04d-401d-85aa-66f352f3b3cf"
+    },
+    {
+      "hanzi": "特别",
+      "pinyin": "tèbié",
+      "meaning": "đặc biệt",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "2ffc0395-98e4-4091-886e-af7b246feffc"
+    },
+    {
+      "hanzi": "感兴趣",
+      "pinyin": "gǎn xìngqù",
+      "meaning": "cảm thấy hứng thú",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "cb3adfc1-4f4c-43c4-8cd3-38aa26441354"
+    },
+    {
+      "hanzi": "兴趣",
+      "pinyin": "xìngqù",
+      "meaning": "niềm hứng thú",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "01ab84df-7c96-4560-8f85-0bacce6acf50"
+    },
+    {
+      "hanzi": "派",
+      "pinyin": "pài",
+      "meaning": "phái, cử đi",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "f998035d-bc40-4687-8f0f-0afa6568495a"
+    },
+    {
+      "hanzi": "高兴",
+      "pinyin": "gāoxìng",
+      "meaning": "vui mừng",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "fb314847-e9ce-4f03-b90f-955c4dad4451"
+    },
+    {
+      "hanzi": "画",
+      "pinyin": "huà",
+      "meaning": "vẽ",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "4b5884fc-2f9a-4750-ac53-ad5d22816a9f"
+    },
+    {
+      "hanzi": "画儿",
+      "pinyin": "huàr",
+      "meaning": "bức tranh",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "08c8cb03-2bef-48db-bd9a-dd346ebf5872"
+    },
+    {
+      "hanzi": "田中",
+      "pinyin": "Tiánzhōng",
+      "meaning": "Tanake (tên của người Nhật)",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "bf69b352-1b2c-4cfe-acd8-8d31ec282315"
+    },
+    {
+      "hanzi": "歌",
+      "pinyin": "gē",
+      "meaning": "bài hát",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "8588dbc4-a191-444a-8a59-a3d785339f25"
+    },
+    {
+      "hanzi": "太极拳",
+      "pinyin": "tàijíquán",
+      "meaning": "thái cực quyền",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "24c3cac3-c50b-425a-a8c6-565ac2c37246"
+    },
+    {
+      "hanzi": "足球",
+      "pinyin": "zúqiú",
+      "meaning": "bóng đá",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "e5d415b5-88b5-49db-867c-16697a85eaf2"
+    },
+    {
+      "hanzi": "比赛",
+      "pinyin": "bǐsài",
+      "meaning": "thi đấu",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "63995480-942d-4d52-ad2e-90b2b3330cb7"
+    },
+    {
+      "hanzi": "网球",
+      "pinyin": "wǎngqiú",
+      "meaning": "quần vợt",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "bde64796-17a9-45da-86b1-243a7825e8ef"
+    },
+    {
+      "hanzi": "武术",
+      "pinyin": "wǔshù",
+      "meaning": "võ thuật",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "15414937-6d55-454b-a711-faa4b2d3c595"
+    },
+    {
+      "hanzi": "惊讶",
+      "pinyin": "jīngyà",
+      "meaning": "kinh ngạc",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "c5e20d9d-fac4-4a99-8c9d-db1be1558850"
+    },
+    {
+      "hanzi": "老外",
+      "pinyin": "lǎowài",
+      "meaning": "người nước ngoài",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "292fc01d-0b52-4279-aea9-65bf94d2e737"
+    },
+    {
+      "hanzi": "笔记本",
+      "pinyin": "bǐjìběn",
+      "meaning": "sổ ghi chép",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "61c6586a-ebd6-474d-9842-8c87307b17c0"
+    },
+    {
+      "hanzi": "希望",
+      "pinyin": "xīwàng",
+      "meaning": "hi vọng",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "72c2448e-392e-47c0-b3d3-8092b684cf53"
+    },
+    {
+      "hanzi": "演出",
+      "pinyin": "yǎnchū",
+      "meaning": "diễn xuất, biểu diễn",
+      "example": "",
+      "known": false,
+      "created": 1798015104047,
+      "lesson": "bài 22",
+      "id": "d8b09b43-1b75-4c68-9993-c58e8ea5c7bb"
+    },
+    {
+      "hanzi": "…边",
+      "pinyin": "…biān",
+      "meaning": "bên, cạnh",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "f56fbe26-8dcc-4161-b095-4bfca1b6f6db"
+    },
+    {
+      "hanzi": "东边",
+      "pinyin": "dōngbian",
+      "meaning": "phía đông",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "0327f9b6-ea9d-4768-9803-201b6e88e31b"
+    },
+    {
+      "hanzi": "西边",
+      "pinyin": "xībian",
+      "meaning": "phía tây",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "be9b17a0-bc02-4fa5-af7e-82eafed94fc7"
+    },
+    {
+      "hanzi": "南边",
+      "pinyin": "nánbian",
+      "meaning": "phía nam",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "7acb63a7-4ac5-433f-ab84-6c623b7e9c0c"
+    },
+    {
+      "hanzi": "北边",
+      "pinyin": "běibian",
+      "meaning": "phía bắc",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "6ca9b552-2464-41dc-8387-7d3119285eaf"
+    },
+    {
+      "hanzi": "前边",
+      "pinyin": "qiánbian",
+      "meaning": "phía trước",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "3e5ed52d-b544-43ab-b8ec-457c23eea488"
+    },
+    {
+      "hanzi": "后边",
+      "pinyin": "hòubian",
+      "meaning": "phía sau",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "fd546325-28b1-493b-a270-f2d3045850a1"
+    },
+    {
+      "hanzi": "左边",
+      "pinyin": "zuǒbian",
+      "meaning": "bên trái",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "ae04989b-249c-4b9e-af29-18b418f5ce82"
+    },
+    {
+      "hanzi": "右边",
+      "pinyin": "yòubian",
+      "meaning": "bên phải",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "af801f77-c945-4932-bdf2-543a29c013b6"
+    },
+    {
+      "hanzi": "里边",
+      "pinyin": "lǐbian",
+      "meaning": "bên trong",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "b580ff73-766c-47fc-a1ce-8d4495181788"
+    },
+    {
+      "hanzi": "外边",
+      "pinyin": "wàibian",
+      "meaning": "bên ngoài",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "9ad9ea92-74cd-459e-b655-ebb9e8afe0b7"
+    },
+    {
+      "hanzi": "上边",
+      "pinyin": "shàngbian",
+      "meaning": "bên trên",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "b243c4f2-afb4-477b-b5cd-4f0d33353443"
+    },
+    {
+      "hanzi": "下边",
+      "pinyin": "xiàbian",
+      "meaning": "bên dưới",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "7195a00c-69d6-4c7f-afd5-f1b102941c02"
+    },
+    {
+      "hanzi": "离",
+      "pinyin": "lí",
+      "meaning": "cách",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "3f7c35a5-48b1-4770-87cf-9140ef642850"
+    },
+    {
+      "hanzi": "远",
+      "pinyin": "yuǎn",
+      "meaning": "xa",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "f429385a-3749-44a1-9e30-4ff0f0d17b85"
+    },
+    {
+      "hanzi": "近",
+      "pinyin": "jìn",
+      "meaning": "gần",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "ac345526-6988-449a-85f0-c0371b7bbe70"
+    },
+    {
+      "hanzi": "地方",
+      "pinyin": "dìfang",
+      "meaning": "địa phương, chỗ, nơi",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "12b44fa0-6ba5-4bb6-abab-1050d126bfee"
+    },
+    {
+      "hanzi": "足球场",
+      "pinyin": "zúqiúchǎng",
+      "meaning": "sân bóng đá",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "9b97c19e-82e4-4bf0-a301-5f54dcc4c4dc"
+    },
+    {
+      "hanzi": "劳驾",
+      "pinyin": "láo jià",
+      "meaning": "làm phiền, làm ơn",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "2215753c-ef04-459f-8fc7-d22ffd28aafe"
+    },
+    {
+      "hanzi": "打听",
+      "pinyin": "dǎting",
+      "meaning": "hỏi, dò hỏi",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "847b9f63-beae-4eb3-957d-50300671eea6"
+    },
+    {
+      "hanzi": "博物馆",
+      "pinyin": "bówùguǎn",
+      "meaning": "nhà bảo tàng",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "abe3ac86-aa58-4ce6-8053-bd68a9b633df"
+    },
+    {
+      "hanzi": "和平",
+      "pinyin": "hépíng",
+      "meaning": "hòa bình",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "93f20f1d-65da-406b-aa6f-07cd1825a4e3"
+    },
+    {
+      "hanzi": "广场",
+      "pinyin": "guǎngchǎng",
+      "meaning": "quảng trường",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "f4582f07-a2ed-428f-9a2a-58e692005f7b"
+    },
+    {
+      "hanzi": "中间",
+      "pinyin": "zhōngjiān",
+      "meaning": "trung gian, giữa",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "48432d96-ed2f-4320-bc0b-a3daa7e49c17"
+    },
+    {
+      "hanzi": "从",
+      "pinyin": "cóng",
+      "meaning": "từ",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "445f2753-2b7b-4d02-9fd3-2f7eef587a54"
+    },
+    {
+      "hanzi": "到",
+      "pinyin": "dào",
+      "meaning": "đến",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "81c00326-4c12-4ee4-9928-3a39f39a7939"
+    },
+    {
+      "hanzi": "米",
+      "pinyin": "mǐ",
+      "meaning": "mét",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "0783c28b-c8de-4fa5-b57c-88d5eeaa1d69"
+    },
+    {
+      "hanzi": "一直",
+      "pinyin": "yìzhí",
+      "meaning": "thẳng, một mạch",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "520e9499-44ae-495b-8153-622a8a3273fc"
+    },
+    {
+      "hanzi": "红绿灯",
+      "pinyin": "hónglǜdēng",
+      "meaning": "đèn xanh đèn đỏ, đèn báo giao thông",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "7460879f-afcf-4c9d-ab59-c89f8ab6c2b8"
+    },
+    {
+      "hanzi": "绿",
+      "pinyin": "lǜ",
+      "meaning": "xanh lục",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "c68402f3-faa6-4858-b21a-beff4a696dc1"
+    },
+    {
+      "hanzi": "灯",
+      "pinyin": "dēng",
+      "meaning": "đèn",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "7fbda8bf-9ebf-4f38-8a23-e1afad9ac5dd"
+    },
+    {
+      "hanzi": "往",
+      "pinyin": "wǎng",
+      "meaning": "qua, tới",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "7906d6ca-9d1c-4911-8522-66122bc46910"
+    },
+    {
+      "hanzi": "左",
+      "pinyin": "zuǒ",
+      "meaning": "trái",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "eb4f9d81-4d55-40b4-a792-ccdb04a89b64"
+    },
+    {
+      "hanzi": "右",
+      "pinyin": "yòu",
+      "meaning": "phải",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "ee5a2bac-6af9-4199-80a1-e056bae1fd6d"
+    },
+    {
+      "hanzi": "拐",
+      "pinyin": "guǎi",
+      "meaning": "rẽ",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "0dbc0e51-4862-4f56-8146-9d5233da5829"
+    },
+    {
+      "hanzi": "马路",
+      "pinyin": "mǎlù",
+      "meaning": "đường lớn, đường cái",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "ce8c5419-64cf-4763-b362-c80e78730321"
+    },
+    {
+      "hanzi": "路",
+      "pinyin": "lù",
+      "meaning": "đường",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "6f58884b-f4d4-4be2-93af-e23e60bb01c3"
+    },
+    {
+      "hanzi": "座",
+      "pinyin": "zuò",
+      "meaning": "tòa (nhà)",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "e7376f11-b314-46f1-bcad-431b79489e6d"
+    },
+    {
+      "hanzi": "白色",
+      "pinyin": "báisè",
+      "meaning": "màu trắng",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "50b399d8-0353-418e-ae95-78cc6cf4167c"
+    },
+    {
+      "hanzi": "平方米",
+      "pinyin": "píngfāngmǐ",
+      "meaning": "mét vuông",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "84795014-0d8f-4c7f-aaed-0268b4e98258"
+    },
+    {
+      "hanzi": "高",
+      "pinyin": "gāo",
+      "meaning": "cao",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "c0cc7285-13ce-43b8-b9d8-790358a2b0cc"
+    },
+    {
+      "hanzi": "迷路",
+      "pinyin": "mí lù",
+      "meaning": "lạc đường",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "15dcbfdb-453c-4e87-ba1b-fadca0172195"
+    },
+    {
+      "hanzi": "公共汽车",
+      "pinyin": "gōnggòng qìchē",
+      "meaning": "xe buýt",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "3d333d31-4d88-4a89-a9d1-dda476bb0e91"
+    },
+    {
+      "hanzi": "出租车",
+      "pinyin": "chūzūchē",
+      "meaning": "xe taxi",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "9480fafc-3318-4e15-b7ef-82e001e62595"
+    },
+    {
+      "hanzi": "司机",
+      "pinyin": "sījī",
+      "meaning": "lái xe",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "1c73d114-da2b-45c6-9a61-2cda407d790c"
+    },
+    {
+      "hanzi": "算了吧",
+      "pinyin": "suàn le ba",
+      "meaning": "thôi được rồi",
+      "example": "",
+      "known": false,
+      "created": 1798015104048,
+      "lesson": "bài 23",
+      "id": "e91e6d47-5711-4a2c-9ed9-61221b444537"
+    },
+    {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "meaning": "biết",
+      "example": "",
+      "known": false,
+      "created": 1798015104049,
+      "lesson": "bài 24",
+      "id": "a956f523-4c9f-4e6f-9985-d348f0678cd0"
+    },
+    {
+      "hanzi": "打",
+      "pinyin": "dǎ",
+      "meaning": "đánh",
+      "example": "",
+      "known": false,
+      "created": 1798015104049,
+      "lesson": "bài 24",
+      "id": "00c207e1-0a70-4811-bfe1-dac8dc4e1ab4"
+    },
+    {
+      "hanzi": "下",
+      "pinyin": "xià",
+      "meaning": "dưới, tiếp theo",
+      "example": "",
+      "known": false,
+      "created": 1798015104049,
+      "lesson": "bài 24",
+      "id": "34036a96-2ebb-4370-b33c-3e29507904b5"
+    },
+    {
+      "hanzi": "报名",
+      "pinyin": "bào míng",
+      "meaning": "ghi tên, báo danh",
+      "example": "",
+      "known": false,
+      "created": 1798015104049,
+      "lesson": "bài 24",
+      "id": "5a400ef7-31eb-473f-a6ae-7ec917f1e57e"
+    },
+    {
+      "hanzi": "开始",
+      "pinyin": "kāishǐ",
+      "meaning": "bắt đầu",
+      "example": "",
+      "known": false,
+      "created": 1798015104049,
+      "lesson": "bài 24",
+      "id": "1ca89219-622f-4bd6-8a90-2ebb4a132db5"
+    },
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "meaning": "lại, lại một lần nữa",
+      "example": "",
+      "known": false,
+      "created": 1798015104049,
+      "lesson": "bài 24",
+      "id": "37994cb9-8bad-4a74-be31-fe761b1e66bd"
+    },
+    {
+      "hanzi": "遍",
+      "pinyin": "biàn",
+      "meaning": "lần, lượt",
+      "example": "",
+      "known": false,
+      "created": 1798015104049,
+      "lesson": "bài 24",
+      "id": "fdfeeadd-2218-473b-8c04-2e41a014baf1"
+    },
+    {
+      "hanzi": "懂",
+      "pinyin": "dǒng",
+      "meaning": "hiểu",
+      "example": "",
+      "known": false,
+      "created": 1798015104049,
+      "lesson": "bài 24",
+      "id": "f828ea89-d957-4527-bcaa-34722185ffef"
+    },
+    {
+      "hanzi": "舒服",
+      "pinyin": "shūfu",
+      "meaning": "dễ chịu",
+      "example": "",
+      "known": false,
+      "created": 1798015104049,
+      "lesson": "bài 24",
+      "id": "815bd1e6-0eda-4ed4-84c0-31f041a5f667"
+    },
+    {
+      "hanzi": "意思",
+      "pinyin": "yìsi",
+      "meaning": "ý nghĩa",
+      "example": "",
+      "known": false,
+      "created": 1798015104049,
+      "lesson": "bài 24",
+      "id": "9beef16d-12b9-4f02-ad8d-c20ae6ea141c"
+    },
+    {
+      "hanzi": "次",
+      "pinyin": "cì",
+      "meaning": "lần, lượt",
+      "example": "",
+      "known": false,
+      "created": 1798015104049,
+      "lesson": "bài 24",
+      "id": "d8d524ec-eed0-4546-9ab0-6cf91e5dfe9e"
+    },
+    {
+      "hanzi": "小时",
+      "pinyin": "xiǎoshí",
+      "meaning": "giờ, tiếng đồng hồ",
+      "example": "",
+      "known": false,
+      "created": 1798015104049,
+      "lesson": "bài 24",
+      "id": "132d5147-cd08-4b7c-b144-7405aa73521f"
+    },
+    {
+      "hanzi": "请假",
+      "pinyin": "qǐng jià",
+      "meaning": "xin nghỉ",
+      "example": "",
+      "known": false,
+      "created": 1798015104049,
+      "lesson": "bài 24",
+      "id": "bf1a62c7-cee4-463e-af3a-a993a3d4c620"
+    },
+    {
+      "hanzi": "头疼",
+      "pinyin": "tóu téng",
+      "meaning": "đau đầu",
+      "example": "",
+      "known": false,
+      "created": 1798015104049,
+      "lesson": "bài 24",
+      "id": "139b360f-9e3e-4eec-9354-22b4c59910fc"
+    },
+    {
+      "hanzi": "头",
+      "pinyin": "tóu",
+      "meaning": "đầu",
+      "example": "",
+      "known": false,
+      "created": 1798015104049,
+      "lesson": "bài 24",
+      "id": "b083af9a-db4a-44b4-8bc5-a0a3888434d3"
+    },
+    {
+      "hanzi": "疼",
+      "pinyin": "téng",
+      "meaning": "đau",
+      "example": "",
+      "known": false,
+      "created": 1798015104049,
+      "lesson": "bài 24",
+      "id": "7fb63c74-915c-4bc1-850f-440b5a1038d5"
+    },
+    {
+      "hanzi": "发烧",
+      "pinyin": "fā shāo",
+      "meaning": "phát sốt, sốt",
+      "example": "",
+      "known": false,
+      "created": 1798015104049,
+      "lesson": "bài 24",
+      "id": "5e9e4a65-98fd-4185-9a5a-6a173987206f"
+    },
+    {
+      "hanzi": "可能",
+      "pinyin": "kěnéng",
+      "meaning": "có thể",
+      "example": "",
+      "known": false,
+      "created": 1798015104050,
+      "lesson": "bài 24",
+      "id": "c8bf7d92-eab2-467c-821b-a157dfb9d180"
+    },
+    {
+      "hanzi": "咳嗽",
+      "pinyin": "késou",
+      "meaning": "ho",
+      "example": "",
+      "known": false,
+      "created": 1798015104050,
+      "lesson": "bài 24",
+      "id": "0a6b8e4d-6a1d-4d1d-84fd-c9ab4e9a0812"
+    },
+    {
+      "hanzi": "感冒",
+      "pinyin": "gǎnmào",
+      "meaning": "cảm, cảm cúm",
+      "example": "",
+      "known": false,
+      "created": 1798015104050,
+      "lesson": "bài 24",
+      "id": "920352e5-3d0b-4989-bdbd-fc2c9acb6465"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "meaning": "trợ từ (đã, rồi)",
+      "example": "",
+      "known": false,
+      "created": 1798015104050,
+      "lesson": "bài 24",
+      "id": "b4e1f434-3104-44b2-8292-5515225bd072"
+    },
+    {
+      "hanzi": "看病",
+      "pinyin": "kàn bìng",
+      "meaning": "khám bệnh",
+      "example": "",
+      "known": false,
+      "created": 1798015104050,
+      "lesson": "bài 24",
+      "id": "14e24e05-2130-4e71-93da-3300f84c3f25"
+    },
+    {
+      "hanzi": "病",
+      "pinyin": "bìng",
+      "meaning": "ốm, bệnh",
+      "example": "",
+      "known": false,
+      "created": 1798015104050,
+      "lesson": "bài 24",
+      "id": "57b4da78-c486-45f3-a703-d20d5c322027"
+    },
+    {
+      "hanzi": "开车",
+      "pinyin": "kāi chē",
+      "meaning": "lái xe",
+      "example": "",
+      "known": false,
+      "created": 1798015104050,
+      "lesson": "bài 24",
+      "id": "cf98d2b5-edad-4558-84de-0fa46f6e229b"
+    },
+    {
+      "hanzi": "游泳",
+      "pinyin": "yóu yǒng",
+      "meaning": "bơi",
+      "example": "",
+      "known": false,
+      "created": 1798015104050,
+      "lesson": "bài 24",
+      "id": "73e2ed81-b67a-4e10-8773-699591d87281"
+    },
+    {
+      "hanzi": "钓鱼",
+      "pinyin": "diào yú",
+      "meaning": "câu cá",
+      "example": "",
+      "known": false,
+      "created": 1798015104050,
+      "lesson": "bài 24",
+      "id": "73ef63a8-6b10-4a74-9424-15c3d28abdf5"
+    },
+    {
+      "hanzi": "停车",
+      "pinyin": "tíng chē",
+      "meaning": "dừng xe",
+      "example": "",
+      "known": false,
+      "created": 1798015104050,
+      "lesson": "bài 24",
+      "id": "f17c49df-9171-4e24-85c7-5906fe655840"
+    },
+    {
+      "hanzi": "滑冰",
+      "pinyin": "huá bīng",
+      "meaning": "trượt băng",
+      "example": "",
+      "known": false,
+      "created": 1798015104050,
+      "lesson": "bài 24",
+      "id": "b60502ea-93b5-4758-9a2d-6794c64cfad4"
+    },
+    {
+      "hanzi": "拍照",
+      "pinyin": "pāi zhào",
+      "meaning": "chụp ảnh",
+      "example": "",
+      "known": false,
+      "created": 1798015104050,
+      "lesson": "bài 24",
+      "id": "41bdfa5a-50f0-4709-9c57-5d30b94750a7"
+    },
+    {
+      "hanzi": "抽/吸烟",
+      "pinyin": "chōu/xī yān",
+      "meaning": "hút thuốc",
+      "example": "",
+      "known": false,
+      "created": 1798015104050,
+      "lesson": "bài 24",
+      "id": "ee9fcea7-796a-4027-8e6b-bb78929e95de"
+    },
+    {
+      "hanzi": "唱歌",
+      "pinyin": "chàng gē",
+      "meaning": "ca hát",
+      "example": "",
+      "known": false,
+      "created": 1798015104050,
+      "lesson": "bài 24",
+      "id": "0bb1b44f-27e2-4365-b8b2-813951ff7ee5"
+    },
+    {
+      "hanzi": "跳舞",
+      "pinyin": "tiào wǔ",
+      "meaning": "nhảy múa",
+      "example": "",
+      "known": false,
+      "created": 1798015104050,
+      "lesson": "bài 24",
+      "id": "933aeaf8-22ad-4d82-9a56-030c49354fc0"
+    },
+    {
+      "hanzi": "打篮球",
+      "pinyin": "dǎ lánqiú",
+      "meaning": "chơi bóng rổ",
+      "example": "",
+      "known": false,
+      "created": 1798015104050,
+      "lesson": "bài 24",
+      "id": "c9544227-095c-45e5-ba04-021fad631ab0"
+    },
+    {
+      "hanzi": "护照",
+      "pinyin": "hùzhào",
+      "meaning": "hộ chiếu",
+      "example": "",
+      "known": false,
+      "created": 1798015104050,
+      "lesson": "bài 24",
+      "id": "7d16fac1-39b6-4932-b4bf-21a497141bb3"
+    },
+    {
+      "hanzi": "驾照",
+      "pinyin": "jiàzhào",
+      "meaning": "bằng lái xe",
+      "example": "",
+      "known": false,
+      "created": 1798015104050,
+      "lesson": "bài 24",
+      "id": "909118cb-cd0d-4426-9a8e-9fa36c285de7"
+    },
+    {
+      "hanzi": "电视台",
+      "pinyin": "diànshìtái",
+      "meaning": "đài truyền hình",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "e4084fef-47cb-4eee-901b-d4ab4cbbc8e3"
+    },
+    {
+      "hanzi": "台",
+      "pinyin": "tái",
+      "meaning": "đài, bệ",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "cf32f06e-27b8-44a8-946d-6ce890bb7cf6"
+    },
+    {
+      "hanzi": "表演",
+      "pinyin": "biǎoyǎn",
+      "meaning": "biểu diễn",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "35ae52a1-625d-49b0-a6a3-250610366bfb"
+    },
+    {
+      "hanzi": "节目",
+      "pinyin": "jiémù",
+      "meaning": "tiết mục",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "39349f3f-428c-4053-bffa-c0f6906722e7"
+    },
+    {
+      "hanzi": "愿意",
+      "pinyin": "yuànyì",
+      "meaning": "bằng lòng",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "8a1db379-7551-4127-8a28-9511bc538c62"
+    },
+    {
+      "hanzi": "为什么",
+      "pinyin": "wèi shénme",
+      "meaning": "tại sao, vì sao",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "69a76b10-cf59-40c9-86c7-319f0543a18a"
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "de",
+      "meaning": "trợ từ (được)",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "a4849468-8690-418f-b1b6-0be9a7de5fe0"
+    },
+    {
+      "hanzi": "不错",
+      "pinyin": "búcuò",
+      "meaning": "không tồi, tuyệt",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "b4d51c3a-74c4-4f45-bf54-51928ca5376c"
+    },
+    {
+      "hanzi": "错",
+      "pinyin": "cuò",
+      "meaning": "tồi, sai",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "984055af-e3cb-48ba-8240-f9dd208dd966"
+    },
+    {
+      "hanzi": "进步",
+      "pinyin": "jìnbù",
+      "meaning": "tiến bộ",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "78969792-a7a8-49e1-9291-507fc2aab114"
+    },
+    {
+      "hanzi": "水平",
+      "pinyin": "shuǐpíng",
+      "meaning": "trình độ",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "35082aad-5f43-4ab3-8cf1-c9250c9ea9f6"
+    },
+    {
+      "hanzi": "提高",
+      "pinyin": "tígāo",
+      "meaning": "đề cao, nâng cao",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "15715939-d326-405d-91fe-16b8ecade53f"
+    },
+    {
+      "hanzi": "快",
+      "pinyin": "kuài",
+      "meaning": "nhanh",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "499c8036-5da4-45b4-b49e-db6fb13cd620"
+    },
+    {
+      "hanzi": "哪里",
+      "pinyin": "nǎli",
+      "meaning": "đâu có",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "763ba6c6-03fb-4304-b9ed-c4cd83436c48"
+    },
+    {
+      "hanzi": "准",
+      "pinyin": "zhǔn",
+      "meaning": "chuẩn",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "e281fb0d-a639-4076-b2f8-06a9d0d6cbfe"
+    },
+    {
+      "hanzi": "流利",
+      "pinyin": "liúlì",
+      "meaning": "lưu loát, trôi chảy",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "c14ce6b3-dcef-43c3-b107-33b4258a2794"
+    },
+    {
+      "hanzi": "努力",
+      "pinyin": "nǔlì",
+      "meaning": "nỗ lực, cố gắng",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "72b85516-329e-4b4f-b9d0-aebc035ad21f"
+    },
+    {
+      "hanzi": "认真",
+      "pinyin": "rènzhēn",
+      "meaning": "chăm chỉ",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "e49ac7ce-2e49-43b8-9b1f-bc462472de1c"
+    },
+    {
+      "hanzi": "看",
+      "pinyin": "kàn",
+      "meaning": "nhìn, xem, thấy",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "0602a9db-38e5-4fc3-89bd-2c58fcde9d46"
+    },
+    {
+      "hanzi": "为",
+      "pinyin": "wèi",
+      "meaning": "vì, để",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "7418fd7b-e9a1-43f0-9e44-1643930b3be0"
+    },
+    {
+      "hanzi": "这么",
+      "pinyin": "zhème",
+      "meaning": "như thế này, như thế",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "3874f269-e87b-4a74-8f06-dd0add011d71"
+    },
+    {
+      "hanzi": "那么",
+      "pinyin": "nàme",
+      "meaning": "như vậy",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "cad92f43-0353-4277-9b93-9f1901bb5154"
+    },
+    {
+      "hanzi": "早",
+      "pinyin": "zǎo",
+      "meaning": "sớm",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "a755a23d-b61e-4311-a146-df8c1a3806f6"
+    },
+    {
+      "hanzi": "运动",
+      "pinyin": "yùndòng",
+      "meaning": "vận động",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "6a19b0fd-3431-49d8-be43-96755d142b92"
+    },
+    {
+      "hanzi": "跑步",
+      "pinyin": "pǎo bù",
+      "meaning": "chạy bộ",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "6596f571-c997-469e-bfc8-2d7d914973bf"
+    },
+    {
+      "hanzi": "跑",
+      "pinyin": "pǎo",
+      "meaning": "chạy",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "8d3422b7-2b1a-4a9d-9852-a2d82b2e8eda"
+    },
+    {
+      "hanzi": "篮球",
+      "pinyin": "lánqiú",
+      "meaning": "bóng rổ",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "7ca57217-66ef-4f11-a7ff-f8e259efc78b"
+    },
+    {
+      "hanzi": "球",
+      "pinyin": "qiú",
+      "meaning": "bóng",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "f030f25b-142b-4f98-950e-78ee0b356d11"
+    },
+    {
+      "hanzi": "刚才",
+      "pinyin": "gāngcái",
+      "meaning": "vừa rồi, vừa mới",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "b7d72f78-0dc1-4d54-b3ad-9322d59a0de9"
+    },
+    {
+      "hanzi": "坚持",
+      "pinyin": "jiānchí",
+      "meaning": "kiên trì",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "bfd9df1e-256f-4920-bd2b-af8ae4ec48fe"
+    },
+    {
+      "hanzi": "因为",
+      "pinyin": "yīnwèi",
+      "meaning": "bởi vì, vì",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "fb6d0f8c-c357-489e-9294-016feb52a6c5"
+    },
+    {
+      "hanzi": "晚",
+      "pinyin": "wǎn",
+      "meaning": "muộn",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "07ecaaf8-2022-4542-91f2-d3d0a99dfa55"
+    },
+    {
+      "hanzi": "行",
+      "pinyin": "xíng",
+      "meaning": "được",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "64310942-c85f-4623-b8d1-1d5e1fc17ee4"
+    },
+    {
+      "hanzi": "文章",
+      "pinyin": "wénzhāng",
+      "meaning": "bài văn",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "03be516f-a160-46a1-80bf-397770a05248"
+    },
+    {
+      "hanzi": "摄影",
+      "pinyin": "shèyǐng",
+      "meaning": "nhiếp ảnh",
+      "example": "",
+      "known": false,
+      "created": 1798015104051,
+      "lesson": "bài 25",
+      "id": "c9657b92-f143-4c02-ab01-15dafb69e9c2"
+    },
+    {
+      "hanzi": "喂",
+      "pinyin": "wèi",
+      "meaning": "alo",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "bf507401-e180-485e-a9af-7ca471b2c279"
+    },
+    {
+      "hanzi": "阿姨",
+      "pinyin": "āyí",
+      "meaning": "dì, cô",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "72d47203-77d6-4d1e-8cdc-0d443286cd54"
+    },
+    {
+      "hanzi": "中学",
+      "pinyin": "zhōngxué",
+      "meaning": "trung học",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "c476815c-3285-4eb3-88e0-74a8658bc7e4"
+    },
+    {
+      "hanzi": "出国",
+      "pinyin": "chū guó",
+      "meaning": "ra nước ngoài",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "fd8f905e-7e11-49f7-b10d-7a4afcc3e634"
+    },
+    {
+      "hanzi": "出",
+      "pinyin": "chū",
+      "meaning": "ra, xuất, xảy ra",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "d95cfe02-b13f-4a31-b237-6f53d408c20e"
+    },
+    {
+      "hanzi": "打(电话)",
+      "pinyin": "dǎ(diànhuà)",
+      "meaning": "gọi (điện thoại)",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "79caa71f-f86c-458e-be38-dbee8b68c487"
+    },
+    {
+      "hanzi": "关机",
+      "pinyin": "guān jī",
+      "meaning": "đóng máy, tắt máy",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "1e066d5a-b20a-4369-b5ad-09808d3e9b46"
+    },
+    {
+      "hanzi": "关",
+      "pinyin": "guān",
+      "meaning": "đóng, tắt",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "80d3ae66-4e24-480e-b895-4980ccd1a035"
+    },
+    {
+      "hanzi": "对了",
+      "pinyin": "duì le",
+      "meaning": "đúng rồi, phải rồi",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "4db31524-0fee-49ab-b9d6-48aa38e639cb"
+    },
+    {
+      "hanzi": "忘",
+      "pinyin": "wàng",
+      "meaning": "quên",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "691e1f69-b130-4b67-8401-dfc5237f21bf"
+    },
+    {
+      "hanzi": "开机",
+      "pinyin": "kāi jī",
+      "meaning": "mở máy",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "3f2b9a4b-902f-4353-be44-346e835b8b0e"
+    },
+    {
+      "hanzi": "开",
+      "pinyin": "kāi",
+      "meaning": "mở",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "c7fe8e33-0f0a-4225-b201-91fa14fddcdb"
+    },
+    {
+      "hanzi": "又",
+      "pinyin": "yòu",
+      "meaning": "lại",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "92543e13-1d61-4f62-824c-3f81b4f9fe4e"
+    },
+    {
+      "hanzi": "响",
+      "pinyin": "xiǎng",
+      "meaning": "kêu, rung chuông (điện thoại)",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "39164b5f-3143-411f-885b-18858810b3ff"
+    },
+    {
+      "hanzi": "接",
+      "pinyin": "jiē",
+      "meaning": "nhận, đón",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "41ce2505-ef39-407e-8cd0-c796eef529ea"
+    },
+    {
+      "hanzi": "踢",
+      "pinyin": "tī",
+      "meaning": "đá (bóng)",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "b57fe284-a1a6-46a1-8df7-fb4527eea268"
+    },
+    {
+      "hanzi": "队",
+      "pinyin": "duì",
+      "meaning": "đội",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "7e427f03-0127-417b-b97d-2aa81f42a383"
+    },
+    {
+      "hanzi": "输",
+      "pinyin": "shū",
+      "meaning": "thua",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "bce82957-9109-46c7-aee7-8a61c6bd88b4"
+    },
+    {
+      "hanzi": "赢",
+      "pinyin": "yíng",
+      "meaning": "thắng",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "b11567d8-0d3a-47fa-9e21-af063c7a427a"
+    },
+    {
+      "hanzi": "比",
+      "pinyin": "bǐ",
+      "meaning": "so, sánh, bì",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "408aa0f6-f765-444d-ac75-43b8c0d6b9cd"
+    },
+    {
+      "hanzi": "祝贺",
+      "pinyin": "zhùhè",
+      "meaning": "chúc mừng",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "326f28d7-bf50-491a-aba5-55b431fdf0ba"
+    },
+    {
+      "hanzi": "哎",
+      "pinyin": "āi",
+      "meaning": "thán từ dùng để bày tỏ sự ngạc nhiên hay bất mãn (ô...)",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "5457a6dd-b566-4fe0-86ad-3afee873b740"
+    },
+    {
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "meaning": "lên (lớp)",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "11537414-da84-4ea0-9048-7dbc3fac3dd5"
+    },
+    {
+      "hanzi": "托福",
+      "pinyin": "Tuōfú",
+      "meaning": "TOEFL",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "e9c65993-f46e-4c8e-86b4-f8b198444b36"
+    },
+    {
+      "hanzi": "已经",
+      "pinyin": "yǐjīng",
+      "meaning": "đã",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "085fdee6-3b52-4048-8627-a3c1012db99c"
+    },
+    {
+      "hanzi": "考",
+      "pinyin": "kǎo",
+      "meaning": "thi, kiểm tra",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "ac2bbce6-b07a-4949-906a-2ed5a324b5e7"
+    },
+    {
+      "hanzi": "陪",
+      "pinyin": "péi",
+      "meaning": "cùng, theo",
+      "example": "",
+      "known": false,
+      "created": 1798015104052,
+      "lesson": "bài 26",
+      "id": "741d8d59-d37d-404f-933a-d5f6d8532315"
+    },
+    {
+      "hanzi": "考试",
+      "pinyin": "kǎoshì",
+      "meaning": "thi",
+      "example": "",
+      "known": false,
+      "created": 1798015104053,
+      "lesson": "bài 26",
+      "id": "be29432e-782f-4d9d-bba4-86dca2330c0c"
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "dé",
+      "meaning": "được",
+      "example": "",
+      "known": false,
+      "created": 1798015104053,
+      "lesson": "bài 26",
+      "id": "4e8b12fe-009a-46ff-a33f-4bef9dd5f0a8"
+    },
+    {
+      "hanzi": "满分",
+      "pinyin": "mǎnfēn",
+      "meaning": "điểm tối đa",
+      "example": "",
+      "known": false,
+      "created": 1798015104053,
+      "lesson": "bài 26",
+      "id": "cdd2e0d5-c875-406c-92c1-a672344dcc12"
+    },
+    {
+      "hanzi": "最",
+      "pinyin": "zuì",
+      "meaning": "nhất",
+      "example": "",
+      "known": false,
+      "created": 1798015104053,
+      "lesson": "bài 26",
+      "id": "66f3aab9-ed0e-45a1-9cf9-8abbd992fbd4"
+    },
+    {
+      "hanzi": "奖学金",
+      "pinyin": "jiǎngxuéjīn",
+      "meaning": "học bổng",
+      "example": "",
+      "known": false,
+      "created": 1798015104053,
+      "lesson": "bài 26",
+      "id": "c8d8c66d-0977-4cd8-a03a-f519491c1cd7"
+    },
+    {
+      "hanzi": "送行",
+      "pinyin": "sòng xíng",
+      "meaning": "tiễn",
+      "example": "",
+      "known": false,
+      "created": 1798015104053,
+      "lesson": "bài 26",
+      "id": "6d69620e-3f0f-4a4c-a7d9-570e5c66c1a7"
+    },
+    {
+      "hanzi": "见面",
+      "pinyin": "jiàn miàn",
+      "meaning": "gặp mặt",
+      "example": "",
+      "known": false,
+      "created": 1798015104053,
+      "lesson": "bài 26",
+      "id": "382be024-6613-4239-b9d0-38f0f419d2d5"
+    },
+    {
+      "hanzi": "预祝",
+      "pinyin": "yùzhù",
+      "meaning": "chúc trước",
+      "example": "",
+      "known": false,
+      "created": 1798015104053,
+      "lesson": "bài 26",
+      "id": "bf2ad995-a79b-4023-9621-46ec4aef1732"
+    },
+    {
+      "hanzi": "成功",
+      "pinyin": "chénggōng",
+      "meaning": "thành công",
+      "example": "",
+      "known": false,
+      "created": 1798015104053,
+      "lesson": "bài 26",
+      "id": "44d64f81-5db0-4613-afd2-298b60379fa7"
+    },
+    {
+      "hanzi": "一路平安",
+      "pinyin": "lì lù píng'ān",
+      "meaning": "lên đường bình an",
+      "example": "",
+      "known": false,
+      "created": 1798015104053,
+      "lesson": "bài 26",
+      "id": "ab7240a0-8b54-461a-9550-5940265e4c0f"
+    },
+    {
+      "hanzi": "哭",
+      "pinyin": "kū",
+      "meaning": "khóc",
+      "example": "",
+      "known": false,
+      "created": 1798015104053,
+      "lesson": "bài 26",
+      "id": "ecc815a4-9160-493a-a840-1c284aab2765"
+    },
+    {
+      "hanzi": "了",
+      "pinyin": "le",
+      "meaning": "rồi (xong rồi) trợ từ động thái biểu thị hành động đã hoàn thành",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "9d5f8976-3edb-4195-99a8-166138ef5813"
+    },
+    {
+      "hanzi": "病人",
+      "pinyin": "bìngrén",
+      "meaning": "bệnh nhân",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "32c0946d-945a-4cee-aa0f-bc1c5c71811a"
+    },
+    {
+      "hanzi": "肚子",
+      "pinyin": "dùzi",
+      "meaning": "bụng",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "9591be77-b346-46e5-a037-f38f5907cf6b"
+    },
+    {
+      "hanzi": "厉害",
+      "pinyin": "lìhai",
+      "meaning": "kinh khủng",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "d0462cf9-fec0-47ff-9d18-99212554d2d0"
+    },
+    {
+      "hanzi": "片",
+      "pinyin": "piàn",
+      "meaning": "viên (thuốc), mảnh, tấm",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "a19b3e53-ac3d-4f44-9b16-0e03a996cd8f"
+    },
+    {
+      "hanzi": "拉肚子",
+      "pinyin": "lā dùzi",
+      "meaning": "đau bụng, tiêu chảy",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "ec39c6a9-f7e5-4e26-b47e-9f8521df2d0e"
+    },
+    {
+      "hanzi": "鱼",
+      "pinyin": "yú",
+      "meaning": "cá",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "13d23298-1698-4b57-8959-30fabff88c10"
+    },
+    {
+      "hanzi": "牛肉",
+      "pinyin": "niúròu",
+      "meaning": "thịt bò",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "39457701-b54f-4e51-96c5-148b5561db20"
+    },
+    {
+      "hanzi": "化验",
+      "pinyin": "huàyàn",
+      "meaning": "xét nghiệm, hóa nghiệm",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "c1aa046f-48f3-4781-a3fc-54636bea353d"
+    },
+    {
+      "hanzi": "大便",
+      "pinyin": "dàbiàn",
+      "meaning": "đại tiện, phân",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "d86f4c9c-7f7d-4dfa-8a1c-062e42f3cc1e"
+    },
+    {
+      "hanzi": "小便",
+      "pinyin": "xiǎobiàn",
+      "meaning": "tiểu tiện",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "a4e80bd1-21f4-4a8f-b9ee-5d9f93ba42a2"
+    },
+    {
+      "hanzi": "检查",
+      "pinyin": "jiǎnchá",
+      "meaning": "kiểm tra",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "5cdf9d82-2632-472f-9dfe-87f841486435"
+    },
+    {
+      "hanzi": "结果",
+      "pinyin": "jiéguǒ",
+      "meaning": "kết quả",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "b84f9ae4-49bb-492d-b2e7-c8cde47b17d7"
+    },
+    {
+      "hanzi": "出来",
+      "pinyin": "chūlai",
+      "meaning": "ra",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "dddc13b8-e78e-4ac4-b5db-555481bdcfc0"
+    },
+    {
+      "hanzi": "得",
+      "pinyin": "dé",
+      "meaning": "được, mắc (bệnh)",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "c2e2c942-89b0-4603-901c-31ef8b9a7a38"
+    },
+    {
+      "hanzi": "肠炎",
+      "pinyin": "chángyán",
+      "meaning": "viêm ruột",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "2f4c2d6b-666a-461c-9f9a-841da9d86f2d"
+    },
+    {
+      "hanzi": "消化",
+      "pinyin": "xiāohuà",
+      "meaning": "tiêu hóa",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "77909c99-f753-4fb3-b5a0-960f5c20c106"
+    },
+    {
+      "hanzi": "开(药)",
+      "pinyin": "kāi (yào)",
+      "meaning": "kê (đơn thuốc)",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "5435b023-8f6b-4cac-b93c-9bff71e1999d"
+    },
+    {
+      "hanzi": "打针",
+      "pinyin": "dǎ zhēn",
+      "meaning": "tiêm",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "c7951f98-f210-49d9-9378-55d991f2fee3"
+    },
+    {
+      "hanzi": "后",
+      "pinyin": "hòu",
+      "meaning": "sau",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "e4a9de4f-f096-4817-8dd7-0ffa9282188a"
+    },
+    {
+      "hanzi": "寂寞",
+      "pinyin": "jìmò",
+      "meaning": "vắng vẻ, cô đơn",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "4224e1c9-ab2a-4322-a54b-d52aa41cf199"
+    },
+    {
+      "hanzi": "所以",
+      "pinyin": "suǒyǐ",
+      "meaning": "cho nên",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "4aa04618-39ee-41a7-8de1-62e75f214c10"
+    },
+    {
+      "hanzi": "别",
+      "pinyin": "bié",
+      "meaning": "đừng",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "507ff471-3596-49ce-aff3-ffcca700b23a"
+    },
+    {
+      "hanzi": "难过",
+      "pinyin": "nánguò",
+      "meaning": "khó chịu, buồn",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "8eaa4889-4b89-45a6-bfcb-0e3f8dcb99db"
+    },
+    {
+      "hanzi": "礼堂",
+      "pinyin": "lǐtáng",
+      "meaning": "hội trường",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "bb4b040c-9b95-4a10-92b6-0673f9f5b64d"
+    },
+    {
+      "hanzi": "舞会",
+      "pinyin": "wǔhuì",
+      "meaning": "vũ hội",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "84a37597-bac3-4d9f-84b8-cb90898bf141"
+    },
+    {
+      "hanzi": "跳舞",
+      "pinyin": "tiào wǔ",
+      "meaning": "khiêu vũ, nhảy",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "07753cc4-b35f-4808-847e-16ce9e670829"
+    },
+    {
+      "hanzi": "嗓子",
+      "pinyin": "sǎngzi",
+      "meaning": "họng",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "e1f01b90-8d50-44ca-93ee-5d7fee95c2e6"
+    },
+    {
+      "hanzi": "出汗",
+      "pinyin": "chū hàn",
+      "meaning": "đổ mồ hôi",
+      "example": "",
+      "known": false,
+      "created": 1798015104054,
+      "lesson": "bài 27",
+      "id": "06ece986-591c-4e1a-b0fd-105cbdf4ce79"
+    },
+    {
+      "hanzi": "租",
+      "pinyin": "zū",
+      "meaning": "thuê",
+      "example": "",
+      "known": false,
+      "created": 1798015104055,
+      "lesson": "bài 28",
+      "id": "9836af48-104c-443e-9f06-c5bc9b5a1d84"
+    },
+    {
+      "hanzi": "套",
+      "pinyin": "tào",
+      "meaning": "bộ, tập",
+      "example": "",
+      "known": false,
+      "created": 1798015104055,
+      "lesson": "bài 28",
+      "id": "ae5b1f45-6e1d-4ae2-b5f4-bddd45e9ba36"
+    },
+    {
+      "hanzi": "房子",
+      "pinyin": "fángzi",
+      "meaning": "nhà, nhà cửa",
+      "example": "",
+      "known": false,
+      "created": 1798015104055,
+      "lesson": "bài 28",
+      "id": "e99cc845-7ea0-4f57-82a3-795847b7a0c0"
+    },
+    {
+      "hanzi": "满意",
+      "pinyin": "mǎnyì",
+      "meaning": "hài lòng",
+      "example": "",
+      "known": false,
+      "created": 1798015104055,
+      "lesson": "bài 28",
+      "id": "6fab85ab-0e6b-4377-b8cc-9121090be559"
+    },
+    {
+      "hanzi": "有的",
+      "pinyin": "yǒude",
+      "meaning": "có cái / có người (biểu thị một bộ phận trong một tập hợp)",
+      "example": "",
+      "known": false,
+      "created": 1798015104055,
+      "lesson": "bài 28",
+      "id": "b35be162-6d1d-4908-a59c-aa8677453f1d"
+    },
+    {
+      "hanzi": "周围",
+      "pinyin": "zhōuwéi",
+      "meaning": "xung quanh",
+      "example": "",
+      "known": false,
+      "created": 1798015104055,
+      "lesson": "bài 28",
+      "id": "9b8507dc-845b-4beb-8d70-a8a8ad2c4f5a"
+    },
+    {
+      "hanzi": "环境",
+      "pinyin": "huánjìng",
+      "meaning": "hoàn cảnh, môi trường",
+      "example": "",
+      "known": false,
+      "created": 1798015104055,
+      "lesson": "bài 28",
+      "id": "0cd7c3c6-7682-4b0f-909a-6ab62d0fd661"
+    },
+    {
+      "hanzi": "乱",
+      "pinyin": "luàn",
+      "meaning": "lộn xộn, bừa bãi",
+      "example": "",
+      "known": false,
+      "created": 1798015104055,
+      "lesson": "bài 28",
+      "id": "25fd8535-dec0-486a-9e95-8afbd9ab0c24"
+    },
+    {
+      "hanzi": "厨房",
+      "pinyin": "chúfáng",
+      "meaning": "nhà bếp",
+      "example": "",
+      "known": false,
+      "created": 1798015104055,
+      "lesson": "bài 28",
+      "id": "40c08b90-3bcd-4599-bf0a-090991f55c45"
+    },
+    {
+      "hanzi": "卧室",
+      "pinyin": "wòshì",
+      "meaning": "phòng ngủ, buồng ngủ",
+      "example": "",
+      "known": false,
+      "created": 1798015104055,
+      "lesson": "bài 28",
+      "id": "0d123495-6f19-4016-8966-1a612927c883"
+    },
+    {
+      "hanzi": "客厅",
+      "pinyin": "kètīng",
+      "meaning": "phòng khách",
+      "example": "",
+      "known": false,
+      "created": 1798015104055,
+      "lesson": "bài 28",
+      "id": "4bf02596-47fb-46ec-a93e-4229bea4cc3b"
+    },
+    {
+      "hanzi": "面积",
+      "pinyin": "miànjī",
+      "meaning": "diện tích",
+      "example": "",
+      "known": false,
+      "created": 1798015104055,
+      "lesson": "bài 28",
+      "id": "43b2f7dc-283b-48b8-bbaa-cf0c26d2f94e"
+    },
+    {
+      "hanzi": "层",
+      "pinyin": "céng",
+      "meaning": "tầng",
+      "example": "",
+      "known": false,
+      "created": 1798015104055,
+      "lesson": "bài 28",
+      "id": "919fc70f-a5ef-4b73-87fe-085b4223c67e"
+    },
+    {
+      "hanzi": "平(方)米",
+      "pinyin": "píng (fāng) mǐ",
+      "meaning": "mét vuông",
+      "example": "",
+      "known": false,
+      "created": 1798015104055,
+      "lesson": "bài 28",
+      "id": "ef36197b-2f98-4dad-90fb-61c1887b7e47"
+    },
+    {
+      "hanzi": "上去",
+      "pinyin": "shàngqu",
+      "meaning": "lên, đi lên",
+      "example": "",
+      "known": false,
+      "created": 1798015104055,
+      "lesson": "bài 28",
+      "id": "9a71c927-7f0d-43e4-a978-04a3f2cb12b0"
+    },
+    {
+      "hanzi": "阳光",
+      "pinyin": "yángguāng",
+      "meaning": "ánh sáng mặt trời",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "1a363f3c-b740-4de3-99b2-62a2f42bf49e"
+    },
+    {
+      "hanzi": "还是",
+      "pinyin": "háishi",
+      "meaning": "hay là",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "97439bb6-297c-40fb-9573-c1840d29996d"
+    },
+    {
+      "hanzi": "妻子",
+      "pinyin": "qīzi",
+      "meaning": "vợ",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "d2b4554e-812b-46c9-917c-e1b1519577dc"
+    },
+    {
+      "hanzi": "情况",
+      "pinyin": "qíngkuàng",
+      "meaning": "tình hình",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "18483dc2-3319-45f3-8ae1-8afcfdc515c9"
+    },
+    {
+      "hanzi": "才",
+      "pinyin": "cái",
+      "meaning": "mới",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "40407131-1b15-4dc7-b42f-74d93f5bf67f"
+    },
+    {
+      "hanzi": "堵车",
+      "pinyin": "dǔ chē",
+      "meaning": "tắc xe, tắc đường",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "0a145d2c-7a31-4542-a303-3e8b72547ac6"
+    },
+    {
+      "hanzi": "赶",
+      "pinyin": "gǎn",
+      "meaning": "đuổi, lao tới, ... kịp, xông tới",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "531eeeee-e14f-4abc-a04d-0d424a6643f4"
+    },
+    {
+      "hanzi": "要是",
+      "pinyin": "yàoshi",
+      "meaning": "nếu, nếu như",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "c4399117-f3f2-4303-8693-9205f563b716"
+    },
+    {
+      "hanzi": "房租",
+      "pinyin": "fángzū",
+      "meaning": "tiền thuê phòng",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "b674e3d9-a127-4e6f-80d9-290136bd5653"
+    },
+    {
+      "hanzi": "虽然",
+      "pinyin": "suīrán",
+      "meaning": "tuy rằng, mặc dù",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "48cce5c9-0868-4a36-8f1b-7ec5a3139a52"
+    },
+    {
+      "hanzi": "真",
+      "pinyin": "zhēn",
+      "meaning": "thật, quả là",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "593be3e1-3ca6-4d02-8e7f-c77ec4f1add9"
+    },
+    {
+      "hanzi": "条",
+      "pinyin": "tiáo",
+      "meaning": "cái, chiếc, con (sông, đường)",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "f91d7720-2ac5-4705-9a48-26d0ed7884b2"
+    },
+    {
+      "hanzi": "河",
+      "pinyin": "hé",
+      "meaning": "sông",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "de88e313-4bee-4f9c-a869-ffa9ff4e2774"
+    },
+    {
+      "hanzi": "交通",
+      "pinyin": "jiāotōng",
+      "meaning": "giao thông",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "cd72977d-54c7-488d-9c90-dc88691c50f5"
+    },
+    {
+      "hanzi": "方便",
+      "pinyin": "fāngbiàn",
+      "meaning": "thuận tiện, tiện lợi",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "8558b954-8257-45b4-a7f0-888e13d932e6"
+    },
+    {
+      "hanzi": "站",
+      "pinyin": "zhàn",
+      "meaning": "bến, ga, trạm",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "e9a664d2-fb50-4bbf-b5ff-7de4215e5d33"
+    },
+    {
+      "hanzi": "公共汽车",
+      "pinyin": "gònggòng qìchē",
+      "meaning": "xe buýt",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "8b7967dc-9edd-4e05-bbf9-72c99161c07c"
+    },
+    {
+      "hanzi": "车站",
+      "pinyin": "chēzhàn",
+      "meaning": "bến xe",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "aee06e94-adaa-4361-9fa7-e20afb6340fe"
+    },
+    {
+      "hanzi": "旁边",
+      "pinyin": "pángbiān",
+      "meaning": "bên cạnh",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "e7ad6b8f-f67e-4c4a-be9d-62feb10f9393"
+    },
+    {
+      "hanzi": "地铁",
+      "pinyin": "dìtiě",
+      "meaning": "tàu điện ngầm",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "9c0b2969-a2bf-44d9-b386-7434c75d37b6"
+    },
+    {
+      "hanzi": "附近",
+      "pinyin": "fùjìn",
+      "meaning": "lân cận, ở gần",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "ee6c5df4-93d9-449a-af4d-e81d9e295dd5"
+    },
+    {
+      "hanzi": "体育馆",
+      "pinyin": "tǐyùguǎn",
+      "meaning": "cung thể thao",
+      "example": "",
+      "known": false,
+      "created": 1798015104056,
+      "lesson": "bài 28",
+      "id": "ae9d8260-00e1-4969-a394-6f380791cd5c"
+    },
+    {
+      "hanzi": "考试",
+      "pinyin": "kǎoshì",
+      "meaning": "thi cử",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "d047afc1-4d8d-42ba-9c6b-1aff73d350b7"
+    },
+    {
+      "hanzi": "题",
+      "pinyin": "tí",
+      "meaning": "đề, đề bài",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "2c782a44-f499-4e36-a191-a0efccf3356d"
+    },
+    {
+      "hanzi": "完",
+      "pinyin": "wán",
+      "meaning": "kết thúc, hết, xong",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "e23cc35d-0ecc-403b-8e20-bd6718921e2b"
+    },
+    {
+      "hanzi": "道",
+      "pinyin": "dào",
+      "meaning": "(thường làm lượng từ cho câu hỏi)",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "ac723e38-138d-4342-83ff-963bb8ec7475"
+    },
+    {
+      "hanzi": "成绩",
+      "pinyin": "chéngjì",
+      "meaning": "thành tích",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "a17ee632-eb4a-4021-8d08-0ef013fa390d"
+    },
+    {
+      "hanzi": "句子",
+      "pinyin": "jùzi",
+      "meaning": "câu",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "6dff2485-9cb3-4e49-b2c9-f58f27494709"
+    },
+    {
+      "hanzi": "干什么",
+      "pinyin": "gàn shénme",
+      "meaning": "làm cái gì",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "3af7600e-3199-4afc-8a55-98e3fb1e721e"
+    },
+    {
+      "hanzi": "干",
+      "pinyin": "gàn",
+      "meaning": "làm",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "27fa56fa-cbaa-4ac0-9275-27649497abaf"
+    },
+    {
+      "hanzi": "看见",
+      "pinyin": "kàn jiàn",
+      "meaning": "nhìn thấy",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "ed34a009-cf3a-4655-856d-350e178ed3ef"
+    },
+    {
+      "hanzi": "见",
+      "pinyin": "jiàn",
+      "meaning": "thấy",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "4936afb3-a22f-499b-a1ce-f6710a594128"
+    },
+    {
+      "hanzi": "词",
+      "pinyin": "cí",
+      "meaning": "(từ)",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "68a654df-1746-4de2-bf70-bd574303b522"
+    },
+    {
+      "hanzi": "糟糕",
+      "pinyin": "zāogāo",
+      "meaning": "hỏng, hỏng bét",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "cb8c81d6-1c59-44b3-9aaa-57b9dfd128f5"
+    },
+    {
+      "hanzi": "成",
+      "pinyin": "chéng",
+      "meaning": "thành, trở thành",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "673345b8-0cab-4313-a5b2-e9a31a0dacb8"
+    },
+    {
+      "hanzi": "回信",
+      "pinyin": "huí xìn",
+      "meaning": "trả lời thư",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "af4bd4fe-bb80-45c1-a8de-894e9bb79a42"
+    },
+    {
+      "hanzi": "故事",
+      "pinyin": "gùshi",
+      "meaning": "chuyện, câu chuyện",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "fe01f998-960d-46e0-8eb5-0732b5493d88"
+    },
+    {
+      "hanzi": "页",
+      "pinyin": "yè",
+      "meaning": "trang",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "3eb09032-e851-4807-9541-f752f48fe310"
+    },
+    {
+      "hanzi": "笑",
+      "pinyin": "xiào",
+      "meaning": "cười",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "88c36a8e-dfd5-43f3-93fd-e2f83929fab1"
+    },
+    {
+      "hanzi": "会话",
+      "pinyin": "huìhuà",
+      "meaning": "hội thoại",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "739ae6af-68ce-4740-ad55-b6b55bb4550a"
+    },
+    {
+      "hanzi": "念",
+      "pinyin": "niàn",
+      "meaning": "đọc",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "6abeea17-2722-49ac-9080-edd1866796a6"
+    },
+    {
+      "hanzi": "答",
+      "pinyin": "dá",
+      "meaning": "đáp, trả lời",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "a47e1ba8-a557-491d-9cb5-a5ab85c3ee64"
+    },
+    {
+      "hanzi": "办法",
+      "pinyin": "bànfa",
+      "meaning": "cách, biện pháp",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "62e62116-ca47-4c0c-b6d4-16c3ca9e872d"
+    },
+    {
+      "hanzi": "合上",
+      "pinyin": "hé shàng",
+      "meaning": "gấp, đóng",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "16983d2e-db1b-4ec1-9ff8-631a511357bc"
+    },
+    {
+      "hanzi": "上",
+      "pinyin": "shàng",
+      "meaning": "làm bổ ngữ chỉ kết quả",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "6bed85a0-95bf-4235-b55d-4b13052ecab9"
+    },
+    {
+      "hanzi": "听见",
+      "pinyin": "tīng jiàn",
+      "meaning": "nghe thấy",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "945b6549-361d-4de4-8656-8abfbf5a6ec2"
+    },
+    {
+      "hanzi": "打开",
+      "pinyin": "dǎ kāi",
+      "meaning": "mở ra",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "d2ce952d-5ac9-4c7e-8cd1-05beda174ff6"
+    },
+    {
+      "hanzi": "作业",
+      "pinyin": "zuòyè",
+      "meaning": "bài tập",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "77c22f8a-af52-452e-87b1-feb4e437f6d9"
+    },
+    {
+      "hanzi": "熟",
+      "pinyin": "shú",
+      "meaning": "thuộc, chín",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "3269801b-4554-4ebc-bcdf-9ee7f589fd82"
+    },
+    {
+      "hanzi": "再",
+      "pinyin": "zài",
+      "meaning": "lại",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "f97eaa26-02dc-45e9-a1b8-35f849d73726"
+    },
+    {
+      "hanzi": "安娜",
+      "pinyin": "Ān nà",
+      "meaning": "Anna",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "9bd60bb6-3d47-4918-8075-8e1d885bae5d"
+    },
+    {
+      "hanzi": "于是",
+      "pinyin": "yúshì",
+      "meaning": "thế là",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "ee4d5c6b-801f-4a01-a58b-d4c97601b034"
+    },
+    {
+      "hanzi": "最好",
+      "pinyin": "zuìhǎo",
+      "meaning": "tốt nhất",
+      "example": "",
+      "known": false,
+      "created": 1798015104057,
+      "lesson": "bài 29",
+      "id": "bb0e5527-8830-466f-8c4c-6b2ba0e4e45d"
+    },
+    {
+      "hanzi": "生活",
+      "pinyin": "shēnghuó",
+      "meaning": "sống, cuộc sống",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "5e143336-d965-4357-ac18-32a47d6c5f36"
+    },
+    {
+      "hanzi": "差不多",
+      "pinyin": "chàbuduō",
+      "meaning": "gần như, hầu như",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "ebdb2429-0e1a-4847-a7f7-6eacac9697f3"
+    },
+    {
+      "hanzi": "习惯",
+      "pinyin": "xíguàn",
+      "meaning": "thói quen, quen",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "6b8b710e-b4df-49e9-9e1d-b07c95356ebb"
+    },
+    {
+      "hanzi": "气候",
+      "pinyin": "qìhòu",
+      "meaning": "khí hậu",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "cf6303e8-d888-4557-99d0-fe698c680d10"
+    },
+    {
+      "hanzi": "干燥",
+      "pinyin": "gānzào",
+      "meaning": "hanh, khô hanh",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "4e7d6891-352c-478d-8796-b9555178eb11"
+    },
+    {
+      "hanzi": "干净",
+      "pinyin": "gānjìng",
+      "meaning": "sạch, sạch sẽ",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "3c0d7f1f-cc41-4021-a9f2-76ba8113b093"
+    },
+    {
+      "hanzi": "菜",
+      "pinyin": "cài",
+      "meaning": "rau, món ăn",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "0a3e53af-ddd7-4c24-9f7a-ea77fa31a2ff"
+    },
+    {
+      "hanzi": "油腻",
+      "pinyin": "yóunì",
+      "meaning": "béo ngậy, ngấy",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "0225a839-88ff-4493-9ef0-bc5d36d23189"
+    },
+    {
+      "hanzi": "牛奶",
+      "pinyin": "niúnǎi",
+      "meaning": "sữa",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "3ab64a1a-bdb5-464c-ad95-6d7af6fa7923"
+    },
+    {
+      "hanzi": "不过",
+      "pinyin": "búguò",
+      "meaning": "nhưng",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "6565f82d-ca15-4436-8f4f-566605209557"
+    },
+    {
+      "hanzi": "课间",
+      "pinyin": "kèjiān",
+      "meaning": "giữa giờ, giữa các tiết học",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "cd28044f-4539-420e-add6-f2fd0ff525a9"
+    },
+    {
+      "hanzi": "块",
+      "pinyin": "kuài",
+      "meaning": "cục, hòn, miếng",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "1cbfca38-0778-44ac-b622-b5fd4523b535"
+    },
+    {
+      "hanzi": "点心",
+      "pinyin": "diǎnxin",
+      "meaning": "điểm tâm, ăn sáng",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "d1b9dfe2-5c4b-449c-aa95-e0c9824f74b7"
+    },
+    {
+      "hanzi": "从来",
+      "pinyin": "cónglái",
+      "meaning": "từ xưa đến nay, từ trước đến giờ",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "016f3be7-e481-42c3-bb66-6e232e2ab6b3"
+    },
+    {
+      "hanzi": "午觉",
+      "pinyin": "wǔjiào",
+      "meaning": "ngủ trưa",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "ec2a6f48-a872-49b7-a20e-e0210491b095"
+    },
+    {
+      "hanzi": "游泳",
+      "pinyin": "yóu yǒng",
+      "meaning": "bơi, bơi lội",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "d0f9bd0d-2032-4ef3-bb09-0f5f603ce8e4"
+    },
+    {
+      "hanzi": "散步",
+      "pinyin": "sàn bù",
+      "meaning": "đi dạo",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "26b369f5-4b28-41a2-bd0a-4cd12a90f97c"
+    },
+    {
+      "hanzi": "功课",
+      "pinyin": "gōngkè",
+      "meaning": "bài vở",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "0d717a10-0636-4daa-885f-3f643cc18224"
+    },
+    {
+      "hanzi": "记住",
+      "pinyin": "jì zhù",
+      "meaning": "nhớ kỹ",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "234b652d-ad6a-49ea-b7d5-c878b844a057"
+    },
+    {
+      "hanzi": "记",
+      "pinyin": "jì",
+      "meaning": "nhớ",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "bee0751c-0a17-4ab5-a9ff-0bba561549c7"
+    },
+    {
+      "hanzi": "一般",
+      "pinyin": "yìbān",
+      "meaning": "thông thường, nhìn chung, bình thường",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "95762691-ea78-4680-82af-76344568c538"
+    },
+    {
+      "hanzi": "感谢",
+      "pinyin": "gǎnxiè",
+      "meaning": "cảm ơn, cảm tạ",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "62bdf42a-6df7-4a9b-8f5f-f62c06319586"
+    },
+    {
+      "hanzi": "父母",
+      "pinyin": "fùmǔ",
+      "meaning": "bố mẹ",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "f6aa42af-62ed-4091-819f-3defc372a889"
+    },
+    {
+      "hanzi": "机会",
+      "pinyin": "jīhuì",
+      "meaning": "cơ hội",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "597b0ba3-5428-45ab-a7c9-98683e0c1250"
+    },
+    {
+      "hanzi": "原来",
+      "pinyin": "yuánlái",
+      "meaning": "vốn dĩ / hóa ra",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "8ddc7cb0-745f-439b-b3f3-e2fc816ce98e"
+    },
+    {
+      "hanzi": "延长",
+      "pinyin": "yáncháng",
+      "meaning": "kéo dài",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "2568770e-282a-4193-9cfe-b00c12524910"
+    },
+    {
+      "hanzi": "练",
+      "pinyin": "liàn",
+      "meaning": "luyện, tập luyện",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "2612b53a-3c1a-4d4c-9564-595f06c8c6df"
+    },
+    {
+      "hanzi": "气功",
+      "pinyin": "qìgōng",
+      "meaning": "khí công",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "1e9a9ef0-470a-4077-8f6e-a17ccfecbb55"
+    },
+    {
+      "hanzi": "好",
+      "pinyin": "hǎo",
+      "meaning": "rất, đến (biểu thị một số lượng nhiều)",
+      "example": "",
+      "known": false,
+      "created": 1798015104058,
+      "lesson": "bài 30",
+      "id": "f9d036c9-70ea-43bf-8d68-11ca54816aa0"
+    },
+    {
+      "hanzi": "不一定",
+      "pinyin": "bù yídìng",
+      "meaning": "không nhất định",
+      "example": "",
+      "known": false,
+      "created": 1798015104059,
+      "lesson": "bài 30",
+      "id": "774e2792-22b4-4a3c-8df4-31708c69c570"
+    },
+    {
+      "hanzi": "钟头",
+      "pinyin": "zhōngtóu",
+      "meaning": "giờ, tiếng đồng hồ",
+      "example": "",
+      "known": false,
+      "created": 1798015104059,
+      "lesson": "bài 30",
+      "id": "eedb946f-11af-4643-a864-98df302c2b05"
+    },
+    {
+      "hanzi": "效果",
+      "pinyin": "xiàoguǒ",
+      "meaning": "hiệu quả",
+      "example": "",
+      "known": false,
+      "created": 1798015104059,
+      "lesson": "bài 30",
+      "id": "422783a5-b1b0-43d6-afde-4a39fa3a0647"
+    },
+    {
+      "hanzi": "挺",
+      "pinyin": "tǐng",
+      "meaning": "rất",
+      "example": "",
+      "known": false,
+      "created": 1798015104059,
+      "lesson": "bài 30",
+      "id": "f230160f-dfac-4fe6-bc2f-d471f2eac4ad"
+    },
+    {
+      "hanzi": "好处",
+      "pinyin": "hǎochù",
+      "meaning": "điểm tốt, chỗ tốt",
+      "example": "",
+      "known": false,
+      "created": 1798015104059,
+      "lesson": "bài 30",
+      "id": "13bc0c24-c2d5-4943-a159-e357872b1ec3"
+    },
+    {
+      "hanzi": "坏处",
+      "pinyin": "huàichù",
+      "meaning": "điểm xấu, chỗ xấu",
+      "example": "",
+      "known": false,
+      "created": 1798015104059,
+      "lesson": "bài 30",
+      "id": "7beee948-9928-4476-9663-b7fb95e22eef"
+    },
+    {
+      "hanzi": "慢性病",
+      "pinyin": "mànxìngbìng",
+      "meaning": "bệnh mãn tính",
+      "example": "",
+      "known": false,
+      "created": 1798015104059,
+      "lesson": "bài 30",
+      "id": "bd0ced1c-e794-4b91-9efc-024cd109ac31"
+    },
+    {
+      "hanzi": "高血压",
+      "pinyin": "gāoxuèyā",
+      "meaning": "cao huyết áp",
+      "example": "",
+      "known": false,
+      "created": 1798015104059,
+      "lesson": "bài 30",
+      "id": "de9919a1-1efa-461e-a28c-c29e19946524"
+    },
+    {
+      "hanzi": "失眠",
+      "pinyin": "shī mián",
+      "meaning": "mất ngủ",
+      "example": "",
+      "known": false,
+      "created": 1798015104059,
+      "lesson": "bài 30",
+      "id": "21973db2-1f59-4259-8c5c-d3cfb0eec931"
+    },
+    {
+      "hanzi": "必须",
+      "pinyin": "bìxū",
+      "meaning": "cần phải, phải",
+      "example": "",
+      "known": false,
+      "created": 1798015104059,
+      "lesson": "bài 30",
+      "id": "abf97470-7aab-4bc1-911a-0a0b81fdf0de"
+    },
+    {
+      "hanzi": "打鱼",
+      "pinyin": "dǎ yú",
+      "meaning": "bắt cá",
+      "example": "",
+      "known": false,
+      "created": 1798015104059,
+      "lesson": "bài 30",
+      "id": "35ae0f0e-caa4-4c4e-b368-4a55ef1794d6"
+    },
+    {
+      "hanzi": "晒",
+      "pinyin": "shài",
+      "meaning": "phơi, phơi nắng",
+      "example": "",
+      "known": false,
+      "created": 1798015104059,
+      "lesson": "bài 30",
+      "id": "4aac4f83-38fb-4f8e-8907-b00366462521"
+    },
+    {
+      "hanzi": "怕",
+      "pinyin": "pà",
+      "meaning": "sợ",
+      "example": "",
+      "known": false,
+      "created": 1798015104059,
+      "lesson": "bài 30",
+      "id": "736a075a-7d06-4a30-ac45-ccb3ef11ad5d"
+    },
+    {
+      "hanzi": "涂",
+      "pinyin": "tú",
+      "meaning": "bôi, tô, quét",
+      "example": "",
+      "known": false,
+      "created": 1798015104059,
+      "lesson": "bài 30",
+      "id": "1b3dd7f8-8585-4639-810f-af21f1474da5"
+    },
+    {
+      "hanzi": "油漆",
+      "pinyin": "yóuqī",
+      "meaning": "sơn",
+      "example": "",
+      "known": false,
+      "created": 1798015104059,
+      "lesson": "bài 30",
+      "id": "b5fa3e46-b21f-4ad6-849d-6781c017a2ee"
+    },
+    {
+      "hanzi": "裤子",
+      "pinyin": "kùzi",
+      "meaning": "quần",
+      "example": "",
+      "known": false,
+      "created": 1798015104059,
+      "lesson": "bài 30",
+      "id": "6eb45d27-9153-41d2-921d-dcda1bd6f34c"
+    }
+  ],
+  "quizzes": 0,
+  "lessons": [
+    "bài 16",
+    "bài 17",
+    "bài 18",
+    "bài 19",
+    "bài 20",
+    "bài 21",
+    "bài 22",
+    "bài 23",
+    "bài 24",
+    "bài 25",
+    "bài 26",
+    "bài 27",
+    "bài 28",
+    "bài 29",
+    "bài 30"
+  ]
+}

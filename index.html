@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f8fb" id="themeColor">
+  <meta name="description" content="Hanzi Desk - ứng dụng học tiếng Trung cá nhân, hoạt động offline.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <title>Hanzi Desk</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="Hanzi Desk trang chủ">
+        <span class="brand-mark">汉</span><span><b>Hanzi Desk</b><small>PERSONAL LEARNING</small></span>
+      </a>
+      <div class="nav-label">KHÔNG GIAN HỌC TẬP</div>
+      <nav class="nav">
+        <button class="nav-item active" data-page="dashboard"><span>◫</span> Tổng quan</button>
+        <button class="nav-item" data-page="vocabulary"><span>文</span> Từ vựng</button>
+        <button class="nav-item" data-page="flashcards"><span>▤</span> Flashcard</button>
+        <button class="nav-item" data-page="readings"><span>朗</span> Bài khóa & luyện tập</button>
+        <button class="nav-item" data-page="quiz"><span>✳</span> Kiểm tra nhanh</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="offline-card"><span class="status-dot"></span><div><b>Chế độ offline</b><small>Dữ liệu lưu trên thiết bị</small></div></div>
+        <button class="nav-item" data-page="settings"><span>⚙</span> Dữ liệu & cài đặt</button>
+      </div>
+      <div class="sidebar-foot">HANZI DESK <span>v1.0.0</span></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="menuBtn" aria-label="Mở menu">☰</button>
+        <div class="breadcrumb">Không gian học tập <span>/</span> <b id="pageCrumb">Tổng quan</b></div>
+        <div class="top-actions"><span class="today" id="todayText"></span><div class="avatar">H</div></div>
+      </header>
+
+      <section class="page active" id="page-dashboard">
+        <div class="welcome-row">
+          <div><div class="eyebrow">THỨC DẬY CÙNG TIẾNG TRUNG</div><h1>Chào bạn! <span class="wave">✦</span></h1><p class="muted">Mỗi ngày một chút, tiến bộ từng ngày.</p></div>
+          <button class="primary-btn" data-go="vocabulary">＋ Thêm từ mới</button>
+        </div>
+        <div class="hero-card">
+          <div class="hero-copy"><div class="hero-tag">YOUR LEARNING SPACE</div><h2>小步前进，<br>每天进步。</h2><p>Tiến từng bước nhỏ, tiến bộ mỗi ngày.</p><button class="light-btn" data-go="quiz">Bắt đầu ôn tập <span>→</span></button></div>
+          <div class="hero-art"><div class="circle c1"></div><div class="circle c2"></div><div class="hanzi-art">学</div><div class="art-caption">LEARN · PRACTICE · GROW</div></div>
+        </div>
+        <div class="section-heading"><div><h2>Tổng quan học tập</h2><p class="muted">Theo dõi hành trình của bạn</p></div></div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-icon purple">文</div><div class="stat-label">Tổng từ vựng</div><div class="stat-value" id="statWords">0</div><div class="stat-note">Từ trong thư viện</div></article>
+          <article class="stat-card"><div class="stat-icon mint">✓</div><div class="stat-label">Đã ghi nhớ</div><div class="stat-value" id="statKnown">0</div><div class="stat-note">Từ bạn đánh dấu đã thuộc</div></article>
+          <article class="stat-card"><div class="stat-icon orange">↻</div><div class="stat-label">Cần ôn tập</div><div class="stat-value" id="statReview">0</div><div class="stat-note">Từ chưa ghi nhớ</div></article>
+          <article class="stat-card"><div class="stat-icon blue">◎</div><div class="stat-label">Lượt kiểm tra</div><div class="stat-value" id="statQuizzes">0</div><div class="stat-note">Số bài quiz đã hoàn thành</div></article>
+        </div>
+        <div class="bottom-grid">
+          <article class="panel"><div class="panel-head"><div><h3>Học nhanh hôm nay</h3><p class="muted">Chọn một hoạt động để bắt đầu</p></div><span class="panel-symbol">✦</span></div><div class="quick-actions"><button class="quick-action" data-go="flashcards"><span class="qa-icon lavender">▤</span><b>Flashcard</b><small>Ghi nhớ từ mới</small><span class="qa-arrow">↗</span></button><button class="quick-action" data-go="quiz"><span class="qa-icon peach">✳</span><b>Kiểm tra nhanh</b><small>15 câu ngẫu nhiên</small><span class="qa-arrow">↗</span></button><button class="quick-action" data-go="vocabulary"><span class="qa-icon palegreen">＋</span><b>Thêm từ mới</b><small>Xây dựng thư viện</small><span class="qa-arrow">↗</span></button></div></article>
+          <article class="panel recent-panel"><div class="panel-head"><div><h3>Từ mới gần đây</h3><p class="muted">Những từ bạn vừa thêm</p></div><button class="text-btn" data-go="vocabulary">Xem tất cả →</button></div><div id="recentWords" class="recent-list"><div class="empty-state">Chưa có từ vựng. Hãy thêm từ đầu tiên nhé!</div></div></article>
+        </div>
+      </section>
+
+      <section class="page" id="page-vocabulary">
+        <div class="page-title-row"><div><div class="eyebrow">VOCABULARY LIBRARY</div><h1>Thư viện từ vựng</h1><p class="muted">Lưu trữ và quản lý kho từ tiếng Trung của bạn.</p></div><div class="vocabulary-actions"><button class="secondary-btn" id="addLessonBtn">＋ Thêm bài</button><button class="primary-btn" id="addWordBtn">＋ Thêm từ mới</button></div></div>
+        <div class="toolbar"><div class="search-box"><span>⌕</span><input id="searchInput" placeholder="Tìm chữ Hán, pinyin hoặc nghĩa tiếng Việt..."></div><select id="filterLesson" aria-label="Lọc theo bài"><option value="all">Tất cả bài</option></select><select id="filterStatus" aria-label="Lọc trạng thái"><option value="all">Tất cả trạng thái</option><option value="new">Chưa thuộc</option><option value="known">Đã ghi nhớ</option></select></div>
+        <div class="table-wrap"><table><thead><tr><th>CHỮ HÁN</th><th>PINYIN</th><th>NGHĨA TIẾNG VIỆT</th><th>BÀI</th><th>TRẠNG THÁI</th><th></th></tr></thead><tbody id="wordTable"></tbody></table><div id="emptyWords" class="empty-state">Chưa có từ nào. Nhấn “Thêm từ mới” để bắt đầu.</div></div>
+        <div class="table-footer"><span id="wordCountLabel">0 từ vựng</span><span>Được lưu tự động trên thiết bị</span></div>
+      </section>
+
+      <section class="page" id="page-flashcards">
+        <div class="page-title-row"><div><div class="eyebrow">MEMORY TRAINING</div><h1>Flashcard</h1><p class="muted">Lật thẻ, ghi nhớ và củng cố từ vựng.</p></div><div class="flash-tools"><select id="flashLessonFilter" aria-label="Chọn bài học"><option value="all">Tất cả bài</option></select><select id="flashFilter" aria-label="Lọc flashcard"><option value="all">Tất cả từ</option><option value="review">Từ cần ôn</option></select><span class="soft-pill" id="flashCount">0 thẻ</span></div></div>
+        <div class="flash-area" id="flashArea"><div class="empty-state">Bạn cần thêm từ vựng trước khi học Flashcard.</div></div>
+      </section>
+
+      <section class="page" id="page-readings">
+        <div class="page-title-row"><div><div class="eyebrow">READING & SPEAKING PRACTICE</div><h1>Bài khóa & luyện tập</h1><p class="muted">Tự thêm đoạn đọc, nghe phát âm mẫu và luyện nói bằng cách ghi âm.</p></div><button class="primary-btn" id="addPassageBtn">＋ Thêm bài đọc</button></div>
+        <div id="passageLibrary">
+          <div class="toolbar"><select id="passageLessonFilter" aria-label="Lọc bài đọc theo bài học"><option value="all">Tất cả bài học</option></select></div>
+          <div class="reading-grid" id="passageList"></div>
+          <div id="emptyPassages" class="empty-state hidden">Chưa có bài đọc. Nhấn “Thêm bài đọc” để tạo nội dung luyện tập của riêng bạn.</div>
+        </div>
+        <article class="panel passage-practice hidden" id="passagePractice">
+          <div class="panel-head"><button class="text-btn" id="backToPassages">← Danh sách bài đọc</button><span class="soft-pill" id="practiceLesson"></span></div>
+          <h2 id="practiceTitle"></h2>
+          <div class="reading-text" id="practiceText"></div>
+          <div class="practice-actions"><button class="primary-btn" id="speakPassage">▶ Nghe phát âm mẫu</button><button class="secondary-btn" id="stopPassageSpeech">■ Dừng phát âm</button><button class="secondary-btn" id="startRecording">● Bắt đầu ghi âm</button><button class="secondary-btn" id="stopRecording" disabled>■ Dừng ghi âm</button></div>
+          <p class="muted practice-status" id="recordingStatus">Cho phép dùng micro để ghi âm và nghe lại giọng đọc của bạn. Bản ghi chỉ giữ tạm trên trang này.</p>
+          <audio id="recordedAudio" class="recorded-audio hidden" controls></audio>
+          <button class="text-btn translation-toggle" id="toggleTranslation">Hiện bản dịch / ghi chú</button>
+          <div class="translation-text hidden" id="translationText"></div>
+        </article>
+      </section>
+
+      <section class="page" id="page-quiz">
+        <div class="page-title-row"><div><div class="eyebrow">QUICK PRACTICE</div><h1>Kiểm tra nhanh</h1><p class="muted">Ôn tập ngẫu nhiên để kiểm tra khả năng ghi nhớ.</p></div></div>
+        <div class="quiz-setup panel" id="quizSetup"><div class="setup-icon">✳</div><h2>Sẵn sàng thử thách?</h2><p class="muted">Một lượt gồm tối đa 15 từ được chọn ngẫu nhiên từ phạm vi bạn chọn.</p><label class="quiz-lesson-select">Phạm vi ôn tập<select id="quizLessonFilter" aria-label="Chọn bài học để kiểm tra"><option value="all">Tất cả từ vựng</option></select></label><div class="mode-select"><label><input type="radio" name="quizMode" value="zhvi" checked><span><b>中文 → Việt</b><small>Nhìn chữ Hán, chọn nghĩa</small></span></label><label><input type="radio" name="quizMode" value="listen"><span><b>Nghe → Việt</b><small>Nghe tiếng Trung, chọn nghĩa</small></span></label><label><input type="radio" name="quizMode" value="vizh"><span><b>Việt → 中文</b><small>Nhìn nghĩa, chọn chữ Hán</small></span></label><label><input type="radio" name="quizMode" value="mixed"><span><b>Kết hợp</b><small>Đổi chiều câu hỏi ngẫu nhiên</small></span></label></div><button class="primary-btn large-btn" id="startQuiz">Bắt đầu kiểm tra →</button><div class="muted tiny" id="quizHint">Cần tối thiểu 4 từ vựng để tạo câu hỏi trắc nghiệm.</div></div>
+        <div id="quizPlay" class="quiz-play panel hidden"></div>
+      </section>
+
+      <section class="page" id="page-settings">
+        <div class="page-title-row"><div><div class="eyebrow">YOUR DATA</div><h1>Dữ liệu & cài đặt</h1><p class="muted">Quản lý dữ liệu cá nhân được lưu trên thiết bị.</p></div></div>
+        <div class="settings-grid">
+          <article class="panel setting-card"><div class="setting-icon purple">⇧</div><h3>Sao lưu dữ liệu</h3><p class="muted">Tải toàn bộ từ vựng và tiến độ về máy dưới dạng JSON.</p><button class="secondary-btn" id="backupBtn">Tải bản sao lưu</button></article>
+          <article class="panel setting-card"><div class="setting-icon mint">⇩</div><h3>Khôi phục dữ liệu</h3><p class="muted">Nạp lại bản sao lưu JSON đã xuất từ Hanzi Desk.</p><label class="secondary-btn file-label">Chọn file sao lưu<input type="file" id="restoreInput" accept=".json,application/json" hidden></label></article>
+          <article class="panel setting-card"><div class="setting-icon orange">▦</div><h3>Excel / CSV</h3><p class="muted">Nhập workbook .xlsx theo cột Tiếng Hán, Pinyin, Nghĩa Tiếng Việt; CSV UTF-8 vẫn được hỗ trợ.</p><button class="secondary-btn" id="exportCsv">Xuất danh sách CSV</button><label class="secondary-btn file-label">Nhập file Excel (.xlsx)<input type="file" id="importXlsx" accept=".xlsx,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden></label><label class="secondary-btn file-label">Nhập danh sách CSV<input type="file" id="importCsv" accept=".csv,.xlsx,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" hidden></label></article>
+          <article class="panel setting-card"><div class="setting-icon blue">⌂</div><h3>Cài đặt ứng dụng</h3><p class="muted">Cài Hanzi Desk ra màn hình chính nếu trình duyệt hỗ trợ.</p><button class="secondary-btn" id="installBtn" disabled>Chưa có lời mời cài đặt</button><small class="muted" id="installHint">Trên iPhone: Safari → Chia sẻ → Thêm vào MH chính.</small></article>
+          <article class="panel setting-card"><div class="setting-icon purple">◐</div><h3>Giao diện</h3><p class="muted">Chọn giao diện sáng hoặc tối cho Hanzi Desk.</p><div class="theme-options" role="group" aria-label="Chọn giao diện"><button type="button" class="theme-option" data-theme-choice="light" aria-pressed="true">☀ Sáng</button><button type="button" class="theme-option" data-theme-choice="dark" aria-pressed="false">☾ Tối</button></div></article>
+          <article class="panel setting-card danger-card"><div class="setting-icon red">!</div><h3>Xóa toàn bộ dữ liệu</h3><p class="muted">Xóa từ vựng và lịch sử trên thiết bị hiện tại. Không thể hoàn tác.</p><button class="danger-btn" id="clearData">Xóa dữ liệu</button></article>
+        </div>
+        <div class="privacy-note"><span>◈</span><div><b>Quyền riêng tư của bạn</b><p>Dữ liệu được lưu cục bộ trong trình duyệt. Ứng dụng không gửi từ vựng của bạn lên máy chủ.</p></div></div>
+      </section>
+      <footer class="main-footer">Hanzi Desk <span>·</span> Học chậm mà chắc, mỗi ngày một chút.<small class="copyright-note">© Nguyễn Văn Huy（阮文辉）</small></footer>
+    </main>
+  </div>
+  <div class="modal-backdrop hidden" id="wordModal"><div class="modal"><div class="modal-head"><div><div class="eyebrow">VOCABULARY</div><h2 id="modalTitle">Thêm từ mới</h2></div><button class="icon-btn" id="closeModal" aria-label="Đóng">×</button></div><form id="wordForm"><input type="hidden" id="wordId"><label>Bài học<select id="wordLesson"><option value="">Chưa phân loại</option></select></label><label>Chữ Hán <span>*</span><input id="hanzi" required maxlength="40" placeholder="你好"></label><label>Pinyin <span>*</span><input id="pinyin" required maxlength="80" placeholder="ni3 hao3"></label><label>Nghĩa tiếng Việt <span>*</span><input id="meaning" required maxlength="160" placeholder="Xin chào"></label><label>Ví dụ / ghi chú<textarea id="example" rows="3" placeholder="你好吗？ - Bạn khỏe không?"></textarea></label><div class="modal-actions"><button type="button" class="secondary-btn" id="cancelModal">Hủy</button><button class="primary-btn" type="submit">Lưu từ vựng</button></div></form></div></div>
+  <div class="modal-backdrop hidden" id="lessonModal"><div class="modal"><div class="modal-head"><div><div class="eyebrow">LESSON</div><h2>Thêm bài học</h2></div><button class="icon-btn" id="closeLessonModal" aria-label="Đóng">×</button></div><form id="lessonForm"><label>Tên bài <span>*</span><input id="lessonName" required maxlength="80" placeholder="Ví dụ: bài 16"></label><div class="modal-actions"><button type="button" class="secondary-btn" id="cancelLessonModal">Hủy</button><button class="primary-btn" type="submit">Thêm bài</button></div></form></div></div>
+  <div class="modal-backdrop hidden" id="sheetModal"><div class="modal sheet-modal"><div class="modal-head"><div><div class="eyebrow">IMPORT WORKBOOK</div><h2>Chọn bài cần nhập</h2></div><button class="icon-btn" id="closeSheetModal" aria-label="Đóng">×</button></div><p class="muted">Tên sheet sẽ được dùng làm tên bài học.</p><form id="sheetForm"><label class="sheet-select-all"><input type="checkbox" id="selectAllSheets" checked> Chọn tất cả bài</label><div id="sheetList" class="sheet-list"></div><div class="modal-actions"><button type="button" class="secondary-btn" id="cancelSheetImport">Hủy</button><button class="primary-btn" type="submit">Nhập bài đã chọn</button></div></form></div></div>
+  <div class="modal-backdrop hidden" id="passageModal"><div class="modal passage-modal"><div class="modal-head"><div><div class="eyebrow">READING PRACTICE</div><h2 id="passageModalTitle">Thêm bài đọc</h2></div><button class="icon-btn" id="closePassageModal" aria-label="Đóng">×</button></div><form id="passageForm"><input type="hidden" id="passageId"><label>Tiêu đề <span>*</span><input id="passageTitle" required maxlength="100" placeholder="Ví dụ: 我的星期天"></label><label>Bài học<select id="passageLesson"><option value="">Không gắn bài học</option></select></label><label>Nội dung tiếng Trung <span>*</span><textarea id="passageContent" rows="7" required maxlength="10000" placeholder="Dán hoặc nhập bài khóa tiếng Trung của bạn..."></textarea></label><label>Bản dịch / ghi chú<textarea id="passageTranslation" rows="3" maxlength="5000" placeholder="Bản dịch hoặc ghi chú để xem khi luyện tập"></textarea></label><div class="modal-actions"><button type="button" class="secondary-btn" id="cancelPassageModal">Hủy</button><button class="primary-btn" type="submit">Lưu bài đọc</button></div></form></div></div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
